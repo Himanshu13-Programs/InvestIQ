@@ -1,0 +1,64 @@
+﻿
+=== sheet 'SLMF': 263 rows x 256 cols ===
+hidden columns: ['B']
+merged ranges: 13
+images: 2
+formula cells: 2 | with no cached value: 0
+non-empty cells: 923 of 67328
+C2='SBI Mutual Fund' | D2='017' | J2='Back to Index'
+C3='SCHEME NAME :' | D3='SBI Large and Midcap Fund'
+C4='PORTFOLIO STATEMENT AS ON :' | D4=datetime.datetime(2026, 10, 31, 0, 0)
+C6='Name of the Instrument / Issuer' | D6='ISIN' | E6='Rating / Industry^' | F6='Quantity' | G6='Market value\n(Rs. in Lakhs)' | H6='% to AUM' | I6='YTM %' | J6='YTC % ##' | K6='Notes & Symbols'
+C8='EQUITY & EQUITY RELATED'
+C9='a) Listed/awaiting listing on Stock Exchanges'
+C10='Equity Shares'
+B11='100006' | C11='HDFC Bank Ltd.' | D11='INE040A01034' | E11='Banks' | F11=38000000 | G11=263264 | H11=6.6
+B12='100012' | C12='ICICI Bank Ltd.' | D12='INE090A01021' | E12='Banks' | F12=11600000 | G12=162168 | H12=4.07
+B13='100024' | C13='Axis Bank Ltd.' | D13='INE238A01034' | E13='Banks' | F13=11000000 | G13=133870 | H13=3.36
+B14='101200' | C14='Gland Pharma Ltd.' | D14='INE068V01023' | E14='Pharmaceuticals & Biotechnology' | F14=3186587 | G14=98653.55 | H14=2.47
+B15='100271' | C15='Balkrishna Industries Ltd.' | D15='INE787D01026' | E15='Auto Components' | F15=4700000 | G15=97412.2 | H15=2.44
+B16='100196' | C16='Berger Paints India Ltd.' | D16='INE463A01038' | E16='Consumer Durables' | F16=20000000 | G16=93020 | H16=2.33
+B17='100173' | C17='Asian Paints Ltd.' | D17='INE021A01026' | E17='Consumer Durables' | F17=3844000 | G17=89180.8 | H17=2.24
+B18='100418' | C18='Adani Enterprises Ltd.' | D18='INE423A01024' | E18='Metals & Minerals Trading' | F18=3426861 | G18=88392.45 | H18=2.22
+B19='100370' | C19='Biocon Ltd.' | D19='INE376G01013' | E19='Pharmaceuticals & Biotechnology' | F19=24100000 | G19=84783.8 | H19=2.13
+B20='102686' | C20='Tata Motors Ltd.' | D20='INE1TAE01010' | E20='Agricultural, Commercial & Construction Vehicles' | F20=21332552 | G20=84551.57 | H20=2.12
+B21='100155' | C21="Divi's Laboratories Ltd." | D21='INE361B01024' | E21='Pharmaceuticals & Biotechnology' | F21=830000 | G21=81174 | H21=2.04
+B22='100365' | C22='Ashok Leyland Ltd.' | D22='INE208A01029' | E22='Agricultural, Commercial & Construction Vehicles' | F22=56000000 | G22=81099.2 | H22=2.03
+B23='100121' | C23='United Breweries Ltd.' | D23='INE686F01025' | E23='Beverages' | F23=6820000 | G23=80496.46 | H23=2.02
+B24='100201' | C24='Aurobindo Pharma Ltd.' | D24='INE406A01037' | E24='Pharmaceuticals & Biotechnology' | F24=4700000 | G24=79025.8 | H24=1.98
+B25='100306' | C25='Abbott India Ltd.' | D25='INE358A01014' | E25='Pharmaceuticals & Biotechnology' | F25=308000 | G25=78955.8 | H25=1.98
+B26='100104' | C26='Kotak Mahindra Bank Ltd.' | D26='INE237A01036' | E26='Banks' | F26=17000000 | G26=78472 | H26=1.97
+B27='100140' | C27='Shree Cement Ltd.' | D27='INE070A01015' | E27='Cement & Cement Products' | F27=335000 | G27=77033.25 | H27=1.93
+B28='100217' | C28='Torrent Power Ltd.' | D28='INE813H01021' | E28='Power' | F28=6500000 | G28=76238.5 | H28=1.91
+B29='100285' | C29='Alkem Laboratories Ltd.' | D29='INE540L01014' | E29='Pharmaceuticals & Biotechnology' | F29=1476712 | G29=75511.67 | H29=1.89
+B30='100447' | C30='LTM Ltd.' | D30='INE214T01019' | E30='IT - Software' | F30=1760000 | G30=74509.6 | H30=1.87
+B31='100090' | C31='Bharat Forge Ltd.' | D31='INE465A01025' | E31='Auto Components' | F31=4250000 | G31=73100 | H31=1.83
+B32='100706' | C32='HDFC Life Insurance Company Ltd.' | D32='INE795G01014' | E32='Insurance' | F32=13673204 | G32=71770.65 | H32=1.8
+B33='102449' | C33='Swiggy Ltd.' | D33='INE00H001014' | E33='Retailing' | F33=38000000 | G33=67108 | H33=1.68
+B34='100154' | C34='Colgate Palmolive (India) Ltd.' | D34='INE259A01022' | E34='Personal Products' | F34=4160742 | G34=66426.25 | H34=1.67
+B35='101378' | C35='FSN E-Commerce Ventures Ltd.' | D35='INE388Y01029' | E35='Retailing' | F35=18000000 | G35=62883 | H35=1.58
+B36='102569' | C36='Hexaware Technologies Ltd.' | D36='INE093A01041' | E36='IT - Software' | F36=12005153 | G36=60241.86 | H36=1.51
+B37='102731' | C37='ICICI Prudential Asset Management Company Ltd.' | D37='INE346A01027' | E37='Capital Markets' | F37=2000000 | G37=54138 | H37=1.36
+B38='100099' | C38='Hindustan Unilever Ltd.' | D38='INE030A01027' | E38='Diversified FMCG' | F38=2900000 | G38=54073.4 | H38=1.36
+B39='100091' | C39='Indus Towers Ltd.' | D39='INE121J01017' | E39='Telecom - Services' | F39=14114908 | G39=53396.7 | H39=1.34
+B40='100221' | C40='Sundram Fasteners Ltd.' | D40='INE387A01021' | E40='Auto Components' | F40=4700000 | G40=48630.9 | H40=1.22
+B41='100227' | C41='Jubilant Foodworks Ltd.' | D41='INE797F01020' | E41='Leisure Services' | F41=11000000 | G41=46409 | H41=1.16
+B42='100200' | C42='Page Industries Ltd.' | D42='INE761H01022' | E42='Textiles & Apparels' | F42=121443 | G42=41897.84 | H42=1.05
+B43='100519' | C43='Westlife Foodworld Ltd.' | D43='INE274F01020' | E43='Leisure Services' | F43=7000000 | G43=41566 | H43=1.04
+B44='100003' | C44='Infosys Ltd.' | D44='INE009A01021' | E44='IT - Software' | F44=3492334 | G44=41384.16 | H44=1.04
+B45='100157' | C45='Godrej Consumer Products Ltd.' | D45='INE102D01028' | E45='Personal Products' | F45=4700000 | G45=38446 | H45=0.96
+B46='100293' | C46='AIA Engineering Ltd.' | D46='INE212H01026' | E46='Industrial Products' | F46=1054511 | G46=37919.16 | H46=0.95
+B47='100362' | C47='JSW Energy Ltd.' | D47='INE121E01018' | E47='Power' | F47=7523810 | G47=37645.38 | H47=0.94
+B48='100010' | C48='State Bank of India' | D48='INE062A01020' | E48='Banks' | F48=3825000 | G48=36790.76 | H48=0.92
+B49='101121' | C49='Adani Energy Solutions Ltd.' | D49='INE931S01010' | E49='Power' | F49=2720000 | G49=36706.4 | H49=0.92
+B50='100043' | C50='ZF Commercial Vehicle Control Systems India Ltd.' | D50='INE342J01019' | E50='Auto Components' | F50=1734360 | G50=36447.58 | H50=0.91
+B51='100019' | C51='ITC Ltd.' | D51='INE154A01025' | E51='Diversified FMCG' | F51=13636625 | G51=36218.88 | H51=0.91
+B52='101553' | C52='Delhivery Ltd.' | D52='INE148O01028' | E52='Transport Services' | F52=9200000 | G52=35512 | H52=0.89
+B53='100380' | C53='Bajaj Finserv Ltd.' | D53='INE918I01026' | E53='Finance' | F53=2060000 | G53=34352.56 | H53=0.86
+B54='100137' | C54='The Ramco Cements Ltd.' | D54='INE331A01037' | E54='Cement & Cement Products' | F54=4700000 | G54=33823.55 | H54=0.85
+B55='100083' | C55='Samvardhana Motherson International Ltd.' | D55='INE775A01035' | E55='Auto Components' | F55=20000000 | G55=31300 | H55=0.79
+B56='100037' | C56='HCL Technologies Ltd.' | D56='INE860A01027' | E56='IT - Software' | F56=2185000 | G56=31203.99 | H56=0.78
+B57='100461' | C57='Astral Ltd.' | D57='INE006I01046' | E57='Industrial Products' | F57=2000000 | G57=26838 | H57=0.67
+B58='100179' | C58='Hero MotoCorp Ltd.' | D58='INE158A01026' | E58='Automobiles' | F58=499000 | G58=25783.33 | H58=0.65
+B59='100011' | C59='Wipro Ltd.' | D59='INE075A01022' | E59='IT - Software' | F59=12699654 | G59=25184.68 | H59=0.63
+B60='100471' | C60='Endurance Technologies Ltd.' | D60='INE913H01037' | E60='Auto Components' | F60=1100000 | G60=25007.4 | H60=0.63

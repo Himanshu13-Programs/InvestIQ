@@ -1,0 +1,148 @@
+﻿61 B='100262' | C='Ingersoll Rand (India) Ltd.' | D='INE177A01018' | E='Industrial Products' | F=616702 | G=24842.61 | H=0.62
+62 B='100284' | C='Dr. Lal Path labs Ltd.' | D='INE600L01024' | E='Healthcare Services' | F=1300000 | G=24783.2 | H=0.62
+63 B='100047' | C='Emami Ltd.' | D='INE548C01032' | E='Personal Products' | F=6500000 | G=23383.75 | H=0.59
+64 B='100184' | C='Tata Steel Ltd.' | D='INE081A01020' | E='Ferrous Metals' | F=13867373 | G=23241.72 | H=0.58
+65 B='100335' | C='Kajaria Ceramics Ltd.' | D='INE217B01036' | E='Consumer Durables' | F=1954741 | G=21681.99 | H=0.54
+66 B='102708' | C='Tenneco Clean Air India Ltd.' | D='INE19RI01016' | E='Auto Components' | F=4900000 | G=21153.3 | H=0.53
+67 B='100028' | C='Lupin Ltd.' | D='INE326A01037' | E='Pharmaceuticals & Biotechnology' | F=1044614 | G=21007.19 | H=0.53
+68 B='100426' | C='Relaxo Footwears Ltd.' | D='INE131B01039' | E='Consumer Durables' | F=7697000 | G=20974.33 | H=0.53
+69 B='101119' | C='SBI Cards & Payment Services Ltd.' | D='INE018E01016' | E='Finance' | F=3980000 | G=20895 | H=0.52
+70 B='100220' | C='Cholamandalam Financial Holdings Ltd.' | D='INE149A01033' | E='Finance' | F=1432535 | G=19357.85 | H=0.49
+71 B='100144' | C='Voltas Ltd.' | D='INE226A01021' | E='Consumer Durables' | F=1875000 | G=19275 | H=0.48
+72 B='100660' | C='Hatsun Agro Product Ltd.' | D='INE473B01035' | E='Food Products' | F=1912000 | G=19033.96 | H=0.48
+73 B='102459' | C='Acme Solar Holdings Ltd.' | D='INE622W01025' | E='Power' | F=4700000 | G=19025.6 | H=0.48
+74 B='102677' | C='LG Electronics India Ltd.' | D='INE324D01010' | E='Consumer Durables' | F=1100000 | G=18275.4 | H=0.46
+75 B='100272' | C='JK Cement Ltd.' | D='INE823G01014' | E='Cement & Cement Products' | F=380000 | G=18184.9 | H=0.46
+76 B='101462' | C='Vedant Fashions Ltd.' | D='INE825V01034' | E='Retailing' | F=3800000 | G=18184.9 | H=0.46
+77 B='101342' | C='Nuvoco Vistas Corporation Ltd.' | D='INE118D01016' | E='Cement & Cement Products' | F=5604494 | G=17956.8 | H=0.45
+78 B='101311' | C='G R Infra projects Ltd.' | D='INE201P01022' | E='Construction' | F=2264279 | G=17091.91 | H=0.43
+79 B='100283' | C='Honeywell Automation India Ltd.' | D='INE671A01010' | E='Industrial Manufacturing' | F=57460 | G=16944.95 | H=0.42
+80 B='100572' | C='Timken India Ltd.' | D='INE325A01013' | E='Industrial Products' | F=560000 | G=15971.2 | H=0.4
+81 B='100097' | C='Coal India Ltd.' | D='INE522F01014' | E='Consumable Fuels' | F=4070000 | G=15832.3 | H=0.4
+82 B='100172' | C='ACC Ltd.' | D='INE012A01025' | E='Cement & Cement Products' | F=1358440 | G=15350.37 | H=0.38
+83 B='102836' | C='Vedanta Aluminium Metal Ltd.' | D='INE1CDF01017' | E='Non - Ferrous Metals' | F=4025841 | G=14350.11 | H=0.36
+84 B='100026' | C='Persistent Systems Ltd.' | D='INE262H01021' | E='IT - Software' | F=178378 | G=10788.3 | H=0.27
+85 B='102127' | C='GO Digit General Insurance Ltd.' | D='INE03JT01014' | E='Insurance' | F=3915565 | G=10203.96 | H=0.26
+86 B='101457' | C='Motherson Sumi Wiring India Ltd.' | D='INE0FS801015' | E='Auto Components' | F=28667307 | G=10073.69 | H=0.25
+87 B='100552' | C='Ganesha Ecosphere Ltd.' | D='INE845D01014' | E='Textiles & Apparels' | F=857462 | G=8570.33 | H=0.21
+88 B='100060' | C='Deepak Nitrite Ltd.' | D='INE288B01029' | E='Chemicals & Petrochemicals' | F=560000 | G=8508.64 | H=0.21
+89 B='100534' | C='Sheela Foam Ltd.' | D='INE916U01025' | E='Consumer Durables' | F=1440401 | G=7814.9 | H=0.2
+90 B='100130' | C='Gujarat Energy Ltd.' | D='INE844O01030' | E='Gas' | F=2923076 | G=6082.92 | H=0.15
+91 B='100008' | C='Sun Pharmaceutical Industries Ltd.' | D='INE044A01036' | E='Pharmaceuticals & Biotechnology' | F=290000 | G=5155.33 | H=0.13
+92 B='100775' | C='Lemon Tree Hotels Ltd.' | D='INE970X01018' | E='Leisure Services' | F=4210285 | G=4600.58 | H=0.12
+93 B='100378' | C='Jindal Steel Ltd.' | D='INE749A01030' | E='Ferrous Metals' | F=284160 | G=3015.51 | H=0.08
+94 B='100814' | C='HDFC Asset Management Co. Ltd.' | D='INE127D01025' | E='Capital Markets' | F=112461 | G=2597.29 | H=0.07
+95 B='103001' | C='Jio Platforms Ltd.' | D='INE0BJO01010' | E='Telecom - Services' | F=90558 | G=1296.16 | H=0.03
+96 B='102851' | C='GSPL Transmission Ltd.' | D='INE1TUG01013' | E='Gas' | F=974358 | G=1116.71 | H=0.03
+97 C='Total' | G=3816640.74 | H=95.72
+99 C='Foreign Securities and /or overseas ETF'
+100 B='3000019' | C='Epam Systems Inc' | D='US29414B1044' | E='IT - Services' | F=299000 | G=40016.56 | H=1
+101 C='Total' | G=40016.56 | H=1
+103 C='b) Unlisted'
+104 B='100427' | C='Manpasand Beverages Ltd.' | D='INE122R01018' | E='Beverages' | F=1682520 | G=0 | H='#' | K='I**'
+105 B='100480' | C='Jadoonet.Com' | D='EQ600401XXXX' | E='Software' | F=81000 | G=0 | H='#' | K='I**'
+106 B='100481' | C='Numero Uno International Ltd.' | D='INE703F01010' | E='IT - Services' | F=500000 | G=0 | H='#' | K='I**'
+107 B='100502' | C='Padmini Technologies Ltd.' | D='INE114B01019' | E='Diversified' | F=250 | G=0 | H='#' | K='I**'
+108 C='Total' | G=0 | H='#'
+110 C='DEBT INSTRUMENTS'
+112 C='a) Listed/awaiting listing on the stock exchanges' | G='NIL' | H='NIL'
+114 C='Non-convertible Preference Shares' | G='NIL' | H='NIL'
+116 C='Securitised Debt Instruments' | G='NIL' | H='NIL'
+118 C='Central Government Securities' | G='NIL' | H='NIL'
+120 C='State Government Securities' | G='NIL' | H='NIL'
+122 C='b) Privately Placed/Unlisted' | G='NIL' | H='NIL'
+124 C='MONEY MARKET INSTRUMENTS'
+125 C='Commercial Paper' | G='NIL' | H='NIL'
+127 C='Certificate of Deposits' | G='NIL' | H='NIL'
+129 C='Treasury Bills'
+130 B='1801507' | C='91 DAY T-BILL 03.12.26' | D='IN002026X222' | E='Sovereign' | F=7000000 | G=6965.78 | H=0.17 | I=5.6028
+131 B='1801406' | C='364 DAY T-BILL 19.11.26' | D='IN002025Z344' | E='Sovereign' | F=3500000 | G=3490.4 | H=0.09 | I=5.5795
+132 C='Total' | G=10456.18 | H=0.26
+134 C='STRIPS' | G='NIL' | H='NIL'
+136 C='Bills Re- Discounting' | G='NIL' | H='NIL'
+138 C='OTHERS'
+139 C='Mutual Fund Units / Exchange Traded Funds' | G='NIL' | H='NIL'
+141 C='Alternative Investment Funds' | G='NIL' | H='NIL'
+143 C='Short Term Deposits' | G='NIL' | H='NIL'
+145 C='Term Deposits Placed as Margins' | G='NIL' | H='NIL'
+147 C='TREPS / Reverse Repo Investments'
+148 B='211260100' | C='TREPS' | G=119711.12 | H=3
+149 C='Total' | G=119711.12 | H=3
+151 C='Other Current Assets / (Liabilities)'
+152 C='Margin amount for Derivative positions' | G=700 | H=0.02
+153 C='Net Receivable / Payable' | G=-300.53 | H='#'
+154 C='Total' | G=399.47 | H=0.02
+156 C='GRAND TOTAL (AUM)' | G=3987224.07 | H=100
+159 C='Notes & Symbols :-'
+160 C='#  -> Less Than 0.005% ; A**  -> Awaiting Listing on Stock Exchanges ;  T** -> Thinly Traded Securities ;  N** -> Non Traded Securities ; I**  -> Illiquid Shares ; R** -> Rights Entitlement ; P**    Preference Shares ; W** Warrants ; PP* Partly Paid; S** --> Suspended forTrading'
+161 C='1. Non Convertible Debentures and  Bonds are considered as Traded based on information provided by external agencies.'
+162 C='2. ^Industry classification as recommended by AMFI and wherever not available, internal classification has been used.'
+163 C='3. ## YTC represents Yield to Call. It is disclosed for Perpetual Bond issued by Banks (i.e. AT-1 Bond / Tier 1 Bond / Tier 2 Bond), as per AMFI Best Practices Guidelines Circular no. 91/2020-21 dated March 24, 2021 on Valuation of AT-1 Bonds and Tier 2 Bonds. \nAs per SEBI Circular SEBI/HO/IMD/PoD1/CIR/P/2024/106 dated August 05, 2024, valuation of AT-1 Bonds are done on Yield to Call basis w.e.f. August 07, 2024. YTC of AT-1 Bonds are now same as itÆs YTM% and hence it is not disclosed separately under YTC%.'
+164 C='4. Total number of instances of deviation in valuation of securities of the scheme from the valuation price given by the valuation agencies during the period are: Nil'
+165 C='5. Aggregate investments by other schemes of SBI Mutual Fund at the end of the period is Rs.20096.97 Lakhs'
+167 C='(A)  Securities is in default beyond its maturity date and its percentage to NAV :' | E='NIL'
+169 C='(B)  Total value and percentage of illiquid equity shares :' | E='0.00 Lakhs' | F=0
+171 C='(C)  NAV at the beginning and end of the month period and dividend bonus etc, if applicable, declared during the period  :'
+173 C='(i) NAV at the beginning and end of the month period :'
+174 C='Plan Name:' | D='NAV as on 30.09.2026 (Rs.)' | E='NAV as on 31.10.2026 (Rs.)'
+175 C='Regular Plan - IDCW Option' | D=277.8499 | E=270.9793
+176 C='Regular Plan - Growth Option' | D=615.0034 | E=599.7957
+177 C='Direct Plan - IDCW Option' | D=351.1631 | E=342.7104
+178 C='Direct Plan - Growth Option' | D=673.733 | E=657.5161
+179 C='IDCW: IDCW stands for æIncome Distribution cum Capital WithdrawalÆ. Investors may note that the amounts can be distributed out of investorsÆ capital (Equalization Reserve), which is part of the sale price that represents realized gains. In line with SEBI Circular no. SEBI/HO/IMD/DF3/CIR/P/2020/194 dated October 5, 2020, nomenclature of Dividend plans / options has been rephrased with Income Distribution cum Capital Withdrawal (IDCW) options w.e.f April 1, 2021. For details on IDCW, please refer notice cum addendum dated March 27, 2021.'
+181 C='(ii) Dividend declared by the Scheme during the month ending October 31, 2026:' | E='NIL'
+183 C='(iii) Bonus declared by the Scheme during the month ending October 31, 2026:' | E='NIL'
+185 C='(D)  Total outstanding exposure in derivative instruments at the end of the period :'
+187 C='Hedging Positions through Futures as on  31-October-2026 : '
+188 C='Underlying' | D='Series' | E='Long / Short' | F='Futures Price when purchased \n( Rs. Per unit)' | G='Current price of the contract\n( Rs. Per unit)' | H='Margin maintained in Rs. Lakhs'
+189 C='Nil'
+191 C='Total %age of existing assets hedged through futures: Nil'
+193 C='For the period 01-October-2026 to 31-October-2026, the following details specified for hedging transactions through futures which have been squared off/expired : '
+194 C='Total Number of contracts where futures were bought (opening balance)' | F='Nil'
+195 C='Total Number of contracts where futures were bought' | F='Nil'
+196 C='Total Number of contracts where futures were sold (opening balance)' | F='Nil'
+197 C='Total Number of contracts where futures were sold' | F='Nil'
+198 C='Gross Notional Value of contracts where futures were bought (opening balance) Rs.' | F='Nil'
+199 C='Gross Notional Value of contracts where futures were bought Rs.' | F='Nil'
+200 C='Gross Notional Value of contracts where futures were sold (opening balance) Rs.' | F='Nil'
+201 C='Gross Notional Value of contracts where futures were sold Rs.' | F='Nil'
+202 C='Net Profit/Loss value on all contracts combined Rs.' | F='Nil'
+205 C='Other than Hedging Positions through Futures as on 31-October-2026 :'
+206 C='Underlying' | D='Series' | E='Long / Short' | F='Futures Price when purchased \n( Rs. Per unit)' | G='Current price of the contract\n( Rs. Per unit)' | H='Margin maintained in Rs. Lakhs'
+207 C='Nil'
+210 C='Total exposure due to futures (non hedging positions) as a %age of net assets : Nil'
+212 C='For the period 01-October-2026 to 31-October-2026, the following details specified for non-hedging transactions through futures which have been squared off/expired : '
+213 C='Total Number of contracts where futures were bought (opening balance)' | F=2338
+214 C='Total Number of contracts where futures were bought' | F=485
+215 C='Total Number of contracts where futures were sold (opening balance)' | F=0
+216 C='Total Number of contracts where futures were sold' | F=2823
+217 C='Gross Notional Value of contracts where futures were bought (opening balance) Rs.' | F=1388782793.78
+218 C='Gross Notional Value of contracts where futures were bought Rs.' | F=221764439.74
+219 C='Gross Notional Value of contracts where futures were sold (opening balance) Rs.' | F=0
+220 C='Gross Notional Value of contracts where futures were sold Rs.' | F=1641259290
+221 C='Net Profit/Loss value on all contracts combined Rs.' | F=30712056.48000002
+223 B='C' | C='Hedging Positions through Options as on October 31, 2026 :'
+225 C='a) through Covered Call Options :'
+227 C='Underlying' | D='Series' | E='Call/Put' | F='Long/Short' | G='Number of Contracts' | H='Strike Price' | I='Option Price when Sold' | J='Current Option Price' | K='Market Value\nof Underlying Assets ' | L='Total Exposure through options as a %age of net assets\n   (In terms of Market Value of Underlying Assets)'
+228 H='(Rs. Per Unit)' | I='(Rs. Per Unit)' | J='(Rs. Per Unit)' | K='(Rs in Lakhs)' | L='%'
+229 C='Nil'
+230 C='Total %age of existing assets hedged through Options' | K='Nil' | L='Nil'
+232 C='b) through Put Options :'
+234 C='Underlying' | D='Series' | E='Call/Put' | F='Long/Short' | G='Number of Contracts' | H='Strike Price' | I='Option Price when Purchased ' | J='Current Option Price' | K='Market Value\n(In terms of Premium)' | L='Total Exposure through options as a %age of net assets \n (In terms of Premium)'
+235 H='(Rs. Per Unit)' | I='(Rs. Per Unit)' | J='(Rs. Per Unit)' | K='(Rs in Lakhs)' | L='%'
+236 C='Nil'
+237 C='Total %age of existing assets hedged through Options' | K='Nil' | L='Nil'
+240 B='C' | C='For the month ended October 31, 2026, details of hedging transactions through Options which have already been exercised/expired are : '
+242 I='Amount Rupees in Lakhs'
+243 C='Scheme Name' | D='For the year ended' | E='Call/Put' | F='Long/Short' | G='Total Number of contracts entered into' | H='Gross Notional Value of contracts entered into' | I='Net Profit/Loss value on all contracts (treat premium paid as loss)'
+244 C='SBI Large and Midcap Fund' | D=datetime.datetime(2026, 10, 31, 0, 0) | E='CALL' | F='Short' | G=67000 | H=987025 | I=8312.2255642
+246 B='D' | C='Other than Hedging Positions through Options as on October 31, 2026 : NIL'
+248 C='For the month ended October 31, 2026, details of non-hedging transactions through Options which have already been exercised/expired are : NIL (Previous Year : NIL)'
+250 C='Hedging Positions through Swaps as on 31-October-2026 : Nil'
+252 C='(E)  Total investments in foreign securities / ADRs / GDRs at the end of the period :' | E='Rs. 40016.56 Lakhs'
+254 C='(F)  Portfolio turnover ratio (Equity Schemes) :' | E=0.5872978434962003
+256 C='(G)  The Average maturity period (Debt Schemes) :' | E='N.A.'
+258 C='(H) Repo transactions in corporate debt securities during the month ending October 31, 2026 :' | E='NIL'
+260 C='Portfolio Turnover Ratio = Lower of purchases or sales of securities during the twelve months ended October 31, 2026 / Average Net Assets during the twelve months ended October 31, 2026.'
+262 C='          Scheme Risk-O-Meter' | E='         Benchmark Risk-O-Meter'
+263 E='Benchmark Name : NIFTY LARGE MIDCAP 250 TRI'
