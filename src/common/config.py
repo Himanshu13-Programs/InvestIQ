@@ -9,9 +9,17 @@ TOKENIZER_DIR = ROOT / "data" / "tokenizer" / "bge-small-en-v1.5"
 FASTEMBED_CACHE_DIR = ROOT / "data" / "fastembed_cache"
 
 COLLECTION = "mf_baseline"
+HYBRID_COLLECTION = "mf_hybrid"
 
 LLM_MODEL = "llama3.1:8b"
+GROQ_JUDGE_MODEL = "openai/gpt-oss-120b"
 EMBED_MODEL = "BAAI/bge-small-en-v1.5"
+SPARSE_MODEL = "Qdrant/bm25"
+
+DENSE_VECTOR_NAME = "dense"
+SPARSE_VECTOR_NAME = "bm25"
+HYBRID_PREFETCH_LIMIT = 20
+HYBRID_TOP_K = 10
 
 
 def load_env(env_path: Path = ROOT / ".env") -> None:
@@ -46,6 +54,20 @@ def get_qdrant_config() -> tuple[str | None, str | None]:
     return endpoint, api_key
 
 
+def get_ollama_url() -> str:
+    """Return the local/configured Ollama base URL."""
+    load_env()
+    return os.getenv("OLLAMA_BASE_URL", "http://127.0.0.1:11434").rstrip("/")
+
+
+def get_groq_config() -> tuple[str | None, str]:
+    """Return (api_key, judge_model) from environment / .env."""
+    load_env()
+    api_key = os.getenv("GROQ_API_KEY")
+    model = os.getenv("GROQ_JUDGE_MODEL", GROQ_JUDGE_MODEL)
+    return api_key, model
+
+
 MANIFEST = {
     "sid---sbi-large-midcap-fund.pdf": {
         "fund": "SBI Large & Midcap Fund",
@@ -75,6 +97,31 @@ MANIFEST = {
     "SBI-CREDIT-RISK-FUND-MONTHLY-PORTFOLIO---OCTOBER-2026.xlsx": {
         "fund": "SBI Credit Risk Fund",
         "doc_type": "portfolio",
+        "as_on_date": "2026-10-31",
+    },
+    "SID_HDFC Housing Opportunities Fund dated November 25, 2026_1.pdf": {
+        "fund": "HDFC Housing Opportunities Fund",
+        "doc_type": "SID",
+        "as_on_date": "2026-11-25",
+    },
+    "Monthly HDFC Housing Opportunities Fund - 31 October 2026.xlsx": {
+        "fund": "HDFC Housing Opportunities Fund",
+        "doc_type": "portfolio",
+        "as_on_date": "2026-10-31",
+    },
+    "SID_HDFC Retirement Fund dated November 25, 2026_0.pdf": {
+        "fund": "HDFC Retirement Fund",
+        "doc_type": "SID",
+        "as_on_date": "2026-11-25",
+    },
+    "Monthly HDFC Retirement Fund - Hybrid-Equity Plan - 31 October 2026.xlsx": {
+        "fund": "HDFC Retirement Fund",
+        "doc_type": "portfolio",
+        "as_on_date": "2026-10-31",
+    },
+    "HDFC MF Factsheet - 31st Oct 2026.pdf": {
+        "fund": "HDFC Mutual Fund",
+        "doc_type": "factsheet",
         "as_on_date": "2026-10-31",
     },
 }

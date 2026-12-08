@@ -1,0 +1,502 @@
+[
+  {
+    "id": "q01",
+    "question": "What was SBI Large & Midcap Fund previously known as?",
+    "reference_answer": "SBI Large & Midcap Fund was previously known as SBI Magnum Multiplier Fund.",
+    "fund": "SBI Large & Midcap Fund",
+    "source_docs": ["sid---sbi-large-midcap-fund.pdf"],
+    "gold_locations": ["page 3"],
+    "type": "factual",
+    "answerable": true
+  },
+  {
+    "id": "q02",
+    "question": "What is the benchmark index of SBI Large & Midcap Fund?",
+    "reference_answer": "The First Tier benchmark of SBI Large & Midcap Fund is Nifty Large Midcap 250 TRI.",
+    "fund": "SBI Large & Midcap Fund",
+    "source_docs": ["sid---sbi-large-midcap-fund.pdf", "SBI-Large-Midcap-Fund-Factsheet-October-2026.pdf"],
+    "gold_locations": ["page 3", "page 1"],
+    "type": "factual",
+    "answerable": true
+  },
+  {
+    "id": "q03",
+    "question": "Who is the Investor Relations / Customer Relations Officer of SBI Funds Management Ltd. listed in the SIDs?",
+    "reference_answer": "Mr. C A Santosh is listed as the Investor/Customer Relations Officer of SBI Funds Management Ltd.",
+    "fund": "SBI Large & Midcap Fund",
+    "source_docs": ["sid---sbi-large-midcap-fund.pdf", "sid---sbi-credit-risk-fund.pdf"],
+    "gold_locations": ["page 5", "page 7"],
+    "type": "factual",
+    "answerable": true
+  },
+  {
+    "id": "q04",
+    "question": "Who manages SBI Large & Midcap Fund and what are his educational qualifications?",
+    "reference_answer": "Mr. Saurabh Pant manages SBI Large & Midcap Fund; his educational qualifications are B.Com, MBE, and C.F.A (USA) Level III candidate.",
+    "fund": "SBI Large & Midcap Fund",
+    "source_docs": ["sid---sbi-large-midcap-fund.pdf"],
+    "gold_locations": ["page 12"],
+    "type": "factual",
+    "answerable": true
+  },
+  {
+    "id": "q05",
+    "question": "Does SBI Large & Midcap Fund undertake segregated portfolio or swing pricing?",
+    "reference_answer": "No, SBI Large & Midcap Fund does not undertake segregated portfolio or swing pricing.",
+    "fund": "SBI Large & Midcap Fund",
+    "source_docs": ["sid---sbi-large-midcap-fund.pdf"],
+    "gold_locations": ["page 5"],
+    "type": "factual",
+    "answerable": true
+  },
+  {
+    "id": "q06",
+    "question": "What is the exit load structure for SBI Large & Midcap Fund?",
+    "reference_answer": "For exit on or before 30 days from the date of allotment the exit load is 0.10%, and for exit after 30 days it is Nil.",
+    "fund": "SBI Large & Midcap Fund",
+    "source_docs": ["sid---sbi-large-midcap-fund.pdf", "SBI-Large-Midcap-Fund-Factsheet-October-2026.pdf"],
+    "gold_locations": ["page 4", "page 1"],
+    "type": "factual",
+    "answerable": true
+  },
+  {
+    "id": "q07",
+    "question": "What are the former scheme names of SBI Credit Risk Fund during its restructuring history?",
+    "reference_answer": "SBI Magnum Income Fund - Floating Rate Plan - Long Term Plan was restructured as SBI Corporate Bond Fund w.e.f. July 17, 2014, and later re-classified as SBI Credit Risk Fund w.e.f. May 16, 2018.",
+    "fund": "SBI Credit Risk Fund",
+    "source_docs": ["sid---sbi-credit-risk-fund.pdf"],
+    "gold_locations": ["page 3"],
+    "type": "factual",
+    "answerable": true
+  },
+  {
+    "id": "q08",
+    "question": "What is the Potential Risk Class (PRC) matrix classification of SBI Credit Risk Fund?",
+    "reference_answer": "SBI Credit Risk Fund has a Potential Risk Class of C-III (Relatively High Credit Risk Class C and Relatively High Interest Rate Risk Class III).",
+    "fund": "SBI Credit Risk Fund",
+    "source_docs": ["sid---sbi-credit-risk-fund.pdf", "SBI-Credit-Risk-Fund-Factsheet-October-2026.pdf"],
+    "gold_locations": ["page 1", "page 2"],
+    "type": "factual",
+    "answerable": true
+  },
+  {
+    "id": "q09",
+    "question": "Who are the fund manager and co-fund manager of SBI Credit Risk Fund?",
+    "reference_answer": "Mr. Lokesh Mallya is the Fund Manager and Mr. Prashanth Sridhar is the Co-Fund Manager (effective July 1, 2026) of SBI Credit Risk Fund.",
+    "fund": "SBI Credit Risk Fund",
+    "source_docs": ["sid---sbi-credit-risk-fund.pdf", "SBI-Credit-Risk-Fund-Factsheet-October-2026.pdf"],
+    "gold_locations": ["page 16", "page 1"],
+    "type": "factual",
+    "answerable": true
+  },
+  {
+    "id": "q10",
+    "question": "What is the exit load structure of SBI Credit Risk Fund?",
+    "reference_answer": "For 8% of the investment, exit load is Nil. For the remaining investment: 3% within 12 months, 1.5% after 12 months up to 24 months, 0.75% after 24 months up to 36 months, and Nil after 36 months.",
+    "fund": "SBI Credit Risk Fund",
+    "source_docs": ["sid---sbi-credit-risk-fund.pdf", "SBI-Credit-Risk-Fund-Factsheet-October-2026.pdf"],
+    "gold_locations": ["page 5", "page 1"],
+    "type": "factual",
+    "answerable": true
+  },
+  {
+    "id": "q11",
+    "question": "What is the ISIN and industry classification of HDFC Bank Ltd. in SBI Large & Midcap Fund's October 2026 portfolio?",
+    "reference_answer": "HDFC Bank Ltd. has ISIN INE040A01034 and is classified under Banks.",
+    "fund": "SBI Large & Midcap Fund",
+    "source_docs": ["SBI-LARGE-MIDCAP-FUND-MONTHLY-PORTFOLIO---OCTOBER-2026.xlsx"],
+    "gold_locations": ["sheet SLMF row 11"],
+    "type": "factual",
+    "answerable": true
+  },
+  {
+    "id": "q12",
+    "question": "Which foreign security is held by SBI Large & Midcap Fund as on October 31, 2026?",
+    "reference_answer": "SBI Large & Midcap Fund holds Epam Systems Inc (ISIN US29414B1044, IT - Services).",
+    "fund": "SBI Large & Midcap Fund",
+    "source_docs": ["SBI-LARGE-MIDCAP-FUND-MONTHLY-PORTFOLIO---OCTOBER-2026.xlsx"],
+    "gold_locations": ["sheet SLMF row 100"],
+    "type": "factual",
+    "answerable": true
+  },
+  {
+    "id": "q13",
+    "question": "Which security is the largest holding in SBI Credit Risk Fund's October 2026 portfolio and what is its credit rating?",
+    "reference_answer": "H.G. Infra Engineering Ltd. (ISIN INE926X08015) is the largest holding at 4.62% to AUM, rated [ICRA]AA-.",
+    "fund": "SBI Credit Risk Fund",
+    "source_docs": ["SBI-CREDIT-RISK-FUND-MONTHLY-PORTFOLIO---OCTOBER-2026.xlsx", "SBI-Credit-Risk-Fund-Factsheet-October-2026.pdf"],
+    "gold_locations": ["sheet SCRF row 19", "page 1"],
+    "type": "factual",
+    "answerable": true
+  },
+  {
+    "id": "q14",
+    "question": "Which security had a credit rating upgrade in SBI Credit Risk Fund's October 2026 factsheet?",
+    "reference_answer": "GMR Airports Ltd. 5% 13AUG28 NCD was upgraded from CRISIL A+ in the previous month to CRISIL AA- in the current month.",
+    "fund": "SBI Credit Risk Fund",
+    "source_docs": ["SBI-Credit-Risk-Fund-Factsheet-October-2026.pdf"],
+    "gold_locations": ["page 2"],
+    "type": "factual",
+    "answerable": true
+  },
+  {
+    "id": "q15",
+    "question": "What securities were newly added to SBI Large & Midcap Fund in October 2026 according to the factsheet?",
+    "reference_answer": "The securities added were ITC Limited (0.91% of AUM), Persistent Systems Limited (0.27%), and Jio Platforms Limited (0.03%).",
+    "fund": "SBI Large & Midcap Fund",
+    "source_docs": ["SBI-Large-Midcap-Fund-Factsheet-October-2026.pdf"],
+    "gold_locations": ["page 2"],
+    "type": "factual",
+    "answerable": true
+  },
+  {
+    "id": "q16",
+    "question": "If an investor submits an application in SBI Large & Midcap Fund without specifying Growth or IDCW, or without specifying an IDCW sub-option, what defaults apply?",
+    "reference_answer": "Between Growth and IDCW, the default option is Growth. Within IDCW, among IDCW Reinvestment, IDCW Payout, and IDCW Transfer, the default is IDCW Payout.",
+    "fund": "SBI Large & Midcap Fund",
+    "source_docs": ["sid---sbi-large-midcap-fund.pdf"],
+    "gold_locations": ["page 4"],
+    "type": "reasoning",
+    "answerable": true
+  },
+  {
+    "id": "q17",
+    "question": "How does the default IDCW sub-option differ between SBI Large & Midcap Fund and SBI Credit Risk Fund?",
+    "reference_answer": "Both schemes default to Growth over IDCW, but within IDCW, SBI Large & Midcap Fund defaults to IDCW Payout whereas SBI Credit Risk Fund defaults to IDCW Reinvestment.",
+    "fund": "both",
+    "source_docs": ["sid---sbi-large-midcap-fund.pdf", "sid---sbi-credit-risk-fund.pdf"],
+    "gold_locations": ["page 4", "page 5"],
+    "type": "reasoning",
+    "answerable": true
+  },
+  {
+    "id": "q18",
+    "question": "If an investor switches from Regular Plan to Direct Plan within SBI Large & Midcap Fund within 15 days of allotment, will exit load be charged?",
+    "reference_answer": "No exit load is levied for switching between Plans within the same Scheme.",
+    "fund": "SBI Large & Midcap Fund",
+    "source_docs": ["sid---sbi-large-midcap-fund.pdf"],
+    "gold_locations": ["page 20"],
+    "type": "reasoning",
+    "answerable": true
+  },
+  {
+    "id": "q19",
+    "question": "If an investor redeems Rs. 1,00,000 from SBI Credit Risk Fund 18 months after allotment, how is the exit load applied?",
+    "reference_answer": "For redemption between 12 and 24 months, 8% of the investment (Rs. 8,000) has Nil exit load, and the remaining 92% (Rs. 92,000) is charged an exit load of 1.5%.",
+    "fund": "SBI Credit Risk Fund",
+    "source_docs": ["sid---sbi-credit-risk-fund.pdf"],
+    "gold_locations": ["page 5"],
+    "type": "reasoning",
+    "answerable": true
+  },
+  {
+    "id": "q20",
+    "question": "Is SBI Large & Midcap Fund's October 2026 large-cap and mid-cap allocation compliant with its SID indicative asset allocation limits?",
+    "reference_answer": "Yes. The SID requires 35% to 65% each in large cap and mid cap equities, and as on October 30, 2026 the factsheet reports 41.81% in Large Cap and 35.01% in Mid Cap, both within the 35%-65% range.",
+    "fund": "SBI Large & Midcap Fund",
+    "source_docs": ["sid---sbi-large-midcap-fund.pdf", "SBI-Large-Midcap-Fund-Factsheet-October-2026.pdf"],
+    "gold_locations": ["page 8", "page 1"],
+    "type": "reasoning",
+    "answerable": true
+  },
+  {
+    "id": "q21",
+    "question": "Why are SBI Credit Risk Fund and SBI Large & Midcap Fund treated differently regarding segregated portfolio and swing pricing disclosures?",
+    "reference_answer": "SBI Credit Risk Fund (a debt credit risk scheme) can undertake both segregated portfolio and swing pricing, whereas SBI Large & Midcap Fund (an equity scheme) does not undertake either.",
+    "fund": "both",
+    "source_docs": ["sid---sbi-large-midcap-fund.pdf", "sid---sbi-credit-risk-fund.pdf"],
+    "gold_locations": ["page 5", "page 6"],
+    "type": "reasoning",
+    "answerable": true
+  },
+  {
+    "id": "q22",
+    "question": "In SBI Credit Risk Fund, if a passive breach of asset allocation occurs, what is the timeline to rebalance and when can it be extended?",
+    "reference_answer": "The fund manager must rebalance within 30 business days from the date of deviation; if unable, written justification must be placed before the Investment Committee, which can extend the timeline up to 60 additional business days.",
+    "fund": "SBI Credit Risk Fund",
+    "source_docs": ["sid---sbi-credit-risk-fund.pdf"],
+    "gold_locations": ["page 13"],
+    "type": "reasoning",
+    "answerable": true
+  },
+  {
+    "id": "q23",
+    "question": "What happens if SBI Credit Risk Fund's AUM decreases after making a contribution to Corporate Debt Market Development Fund (CDMDF) units?",
+    "reference_answer": "If the scheme's AUM decreases, there is no return or redemption from CDMDF; the contribution and any appreciation remain locked-in until winding up of the CDMDF.",
+    "fund": "SBI Credit Risk Fund",
+    "source_docs": ["sid---sbi-credit-risk-fund.pdf"],
+    "gold_locations": ["page 11"],
+    "type": "reasoning",
+    "answerable": true
+  },
+  {
+    "id": "q24",
+    "question": "Why does SBI Large & Midcap Fund have a 10:00 a.m. next-business-day NAV disclosure time mentioned alongside 11:00 p.m. same-day?",
+    "reference_answer": "Standard domestic NAVs are disclosed by 11:00 p.m. on the same business day, whereas on business days where the scheme invests in overseas/foreign securities (or CDMDF NAV is delayed in debt schemes), NAV is disclosed by 10:00 a.m. on the following business day.",
+    "fund": "SBI Large & Midcap Fund",
+    "source_docs": ["sid---sbi-large-midcap-fund.pdf", "sid---sbi-credit-risk-fund.pdf"],
+    "gold_locations": ["page 3", "page 4"],
+    "type": "reasoning",
+    "answerable": true
+  },
+  {
+    "id": "q25",
+    "question": "Can SBI Credit Risk Fund invest in AA+ rated corporate bonds as its predominant holdings?",
+    "reference_answer": "No, SBI Credit Risk Fund is required to predominantly invest in corporate bonds rated AA and below, explicitly excluding AA+ rated corporate bonds.",
+    "fund": "SBI Credit Risk Fund",
+    "source_docs": ["sid---sbi-credit-risk-fund.pdf", "SBI-Credit-Risk-Fund-Factsheet-October-2026.pdf"],
+    "gold_locations": ["page 3", "page 17", "page 1"],
+    "type": "reasoning",
+    "answerable": true
+  },
+  {
+    "id": "q26",
+    "question": "Based on the October 2026 factsheet, did SBI Large & Midcap Fund outperform its benchmark NIFTY Large MidCap 250 TRI over 1, 3, and 5 years under the Direct Plan?",
+    "reference_answer": "Over 1 year (-5.10% vs -5.99%), 3 years (11.94% vs 11.53%), and 5 years (11.46% vs 10.59%), the Direct Plan outperformed the benchmark in all three periods.",
+    "fund": "SBI Large & Midcap Fund",
+    "source_docs": ["SBI-Large-Midcap-Fund-Factsheet-October-2026.pdf"],
+    "gold_locations": ["page 1"],
+    "type": "reasoning",
+    "answerable": true
+  },
+  {
+    "id": "q27",
+    "question": "Why are unlisted equity holdings like Manpasand Beverages Ltd. shown with 0 market value and '#' in the % to AUM column of SBI Large & Midcap Fund's portfolio?",
+    "reference_answer": "The portfolio notes specify that '#' denotes Less Than 0.005% and 'I**' denotes Illiquid Shares, and these unlisted holdings are valued at 0.",
+    "fund": "SBI Large & Midcap Fund",
+    "source_docs": ["SBI-LARGE-MIDCAP-FUND-MONTHLY-PORTFOLIO---OCTOBER-2026.xlsx"],
+    "gold_locations": ["sheet SLMF row 104", "sheet SLMF row 160"],
+    "type": "reasoning",
+    "answerable": true
+  },
+  {
+    "id": "q28",
+    "question": "How is the Total Expense Ratio (TER) different from the Base Expense Ratio (BER) as explained in the factsheets?",
+    "reference_answer": "TER equals Base Expense Ratio (BER, excluding GST) plus brokerage cost, transaction cost for trade execution, and statutory levies including GST.",
+    "fund": "both",
+    "source_docs": ["SBI-Large-Midcap-Fund-Factsheet-October-2026.pdf", "SBI-Credit-Risk-Fund-Factsheet-October-2026.pdf"],
+    "gold_locations": ["page 1"],
+    "type": "reasoning",
+    "answerable": true
+  },
+  {
+    "id": "q29",
+    "question": "What happens if an investor submits multiple purchase applications exceeding Rs. 10 crores in SBI Credit Risk Fund?",
+    "reference_answer": "The AMC reserves the right to reject or compulsorily redeem units without any notice to the investor at applicable NAV if multiple applications/transactions submitted by an investor (identified by PAN) amount to more than Rs. 10 crores.",
+    "fund": "SBI Credit Risk Fund",
+    "source_docs": ["sid---sbi-credit-risk-fund.pdf"],
+    "gold_locations": ["page 6"],
+    "type": "reasoning",
+    "answerable": true
+  },
+  {
+    "id": "q30",
+    "question": "In SBI Credit Risk Fund's SID, why does the AMC recommend investors consider unadjusted portfolio maturity in addition to duration?",
+    "reference_answer": "Because the scheme holds floating rate instruments and interest rate derivatives whose duration is linked to the interest rate reset period; under some market circumstances volatility may exceed what duration alone suggests.",
+    "fund": "SBI Credit Risk Fund",
+    "source_docs": ["SBI-CREDIT-RISK-FUND-MONTHLY-PORTFOLIO---OCTOBER-2026.xlsx"],
+    "gold_locations": ["sheet SCRF row 134"],
+    "type": "reasoning",
+    "answerable": true
+  },
+  {
+    "id": "q31",
+    "question": "Compare the Direct Plan Growth NAV change from September 30, 2026 to October 31, 2026 between SBI Large & Midcap Fund and SBI Credit Risk Fund using their monthly portfolios.",
+    "reference_answer": "SBI Large & Midcap Fund Direct Plan Growth NAV moved from Rs. 673.733 to Rs. 657.5161, while SBI Credit Risk Fund Direct Plan Growth NAV moved from Rs. 54.2013 to Rs. 54.1184.",
+    "fund": "both",
+    "source_docs": ["SBI-LARGE-MIDCAP-FUND-MONTHLY-PORTFOLIO---OCTOBER-2026.xlsx", "SBI-CREDIT-RISK-FUND-MONTHLY-PORTFOLIO---OCTOBER-2026.xlsx"],
+    "gold_locations": ["sheet SLMF row 178", "sheet SCRF row 149"],
+    "type": "multi-hop",
+    "answerable": true
+  },
+  {
+    "id": "q32",
+    "question": "What is the combined total AUM (in Rs. Lakhs and Rs. Crores) of SBI Large & Midcap Fund and SBI Credit Risk Fund as of October 2026?",
+    "reference_answer": "SBI Large & Midcap Fund has AUM of Rs. 39,87,224.07 Lakhs (Rs. 39,872.24 Cr) and SBI Credit Risk Fund has AUM of Rs. 2,17,669.61 Lakhs (Rs. 2,176.70 Cr), totaling Rs. 42,04,893.68 Lakhs (Rs. 42,048.94 Cr).",
+    "fund": "both",
+    "source_docs": ["SBI-LARGE-MIDCAP-FUND-MONTHLY-PORTFOLIO---OCTOBER-2026.xlsx", "SBI-CREDIT-RISK-FUND-MONTHLY-PORTFOLIO---OCTOBER-2026.xlsx", "SBI-Large-Midcap-Fund-Factsheet-October-2026.pdf", "SBI-Credit-Risk-Fund-Factsheet-October-2026.pdf"],
+    "gold_locations": ["sheet SLMF row 156", "sheet SCRF row 119", "page 1"],
+    "type": "multi-hop",
+    "answerable": true
+  },
+  {
+    "id": "q33",
+    "question": "Which securities were deleted or reduced from SBI Large & Midcap Fund in October 2026 according to the factsheet, and what is the current % to AUM of Indus Towers Ltd. in the portfolio Excel?",
+    "reference_answer": "Indus Towers Limited (1.34%), Jubilant Foodworks Ltd (1.16%), Infosys Limited (1.04%), JSW Energy Limited (0.94%), Ingersoll Rand (India) Limited (0.62%), Kajaria Ceramics Ltd (0.54%), J.K.Cement Ltd. (0.46%), Honeywell Automation India Limited (0.42%), Tata Motors Passenger Vehicles Limited (0.25%), and Jindal Steel Limited (0.08%) were listed under deleted/reduced; Indus Towers Ltd. stands at 1.34% to AUM in the October 2026 portfolio.",
+    "fund": "SBI Large & Midcap Fund",
+    "source_docs": ["SBI-Large-Midcap-Fund-Factsheet-October-2026.pdf", "SBI-LARGE-MIDCAP-FUND-MONTHLY-PORTFOLIO---OCTOBER-2026.xlsx"],
+    "gold_locations": ["page 2", "sheet SLMF row 39"],
+    "type": "multi-hop",
+    "answerable": true
+  },
+  {
+    "id": "q34",
+    "question": "How does SBI Credit Risk Fund's actual CDMDF investment percentage in the October 2026 portfolio compare to the 25 bps target mentioned in the SID?",
+    "reference_answer": "The SID states the scheme must invest 25 bps (0.25%) of its AUM in CDMDF units, and in the October 2026 portfolio it holds Corporate Debt Market Development Fund-A2 valued at Rs. 853.04 Lakhs, which is 0.39% (39 bps) of AUM.",
+    "fund": "SBI Credit Risk Fund",
+    "source_docs": ["sid---sbi-credit-risk-fund.pdf", "SBI-CREDIT-RISK-FUND-MONTHLY-PORTFOLIO---OCTOBER-2026.xlsx"],
+    "gold_locations": ["page 11", "sheet SCRF row 95"],
+    "type": "multi-hop",
+    "answerable": true
+  },
+  {
+    "id": "q35",
+    "question": "Compare the Regular Plan and Direct Plan TERs of SBI Large & Midcap Fund and SBI Credit Risk Fund in October 2026, and identify which scheme has a lower Direct Plan TER.",
+    "reference_answer": "SBI Large & Midcap Fund has Regular TER 1.66% and Direct TER 0.86%, while SBI Credit Risk Fund has Regular TER 1.54% and Direct TER 0.90%. SBI Large & Midcap Fund has the lower Direct Plan TER (0.86% vs 0.90%).",
+    "fund": "both",
+    "source_docs": ["SBI-Large-Midcap-Fund-Factsheet-October-2026.pdf", "SBI-Credit-Risk-Fund-Factsheet-October-2026.pdf"],
+    "gold_locations": ["page 1"],
+    "type": "multi-hop",
+    "answerable": true
+  },
+  {
+    "id": "q36",
+    "question": "What are the Standard Deviation, Beta, Sharpe Ratio, and Information Ratio of SBI Large & Midcap Fund as on October 30, 2026?",
+    "reference_answer": "Standard Deviation is 13.90%, Beta is 0.83, Sharpe Ratio is 0.41, and Information Ratio is -0.21.",
+    "fund": "SBI Large & Midcap Fund",
+    "source_docs": ["SBI-Large-Midcap-Fund-Factsheet-October-2026.pdf"],
+    "gold_locations": ["page 1"],
+    "type": "numeric",
+    "answerable": true
+  },
+  {
+    "id": "q37",
+    "question": "What are the Modified Duration, Average Maturity, Macaulay Duration, and Yield to Maturity (YTM) of SBI Credit Risk Fund in the October 2026 factsheet?",
+    "reference_answer": "Modified Duration is 2.06 years, Average Maturity is 2.80 years, Macaulay Duration is 2.20 years, and Yield to Maturity is 9.38%.",
+    "fund": "SBI Credit Risk Fund",
+    "source_docs": ["SBI-Credit-Risk-Fund-Factsheet-October-2026.pdf"],
+    "gold_locations": ["page 1"],
+    "type": "numeric",
+    "answerable": true
+  },
+  {
+    "id": "q38",
+    "question": "What is the quantity, market value (Rs. in Lakhs), and % to AUM of HDFC Bank Ltd. in SBI Large & Midcap Fund as on October 31, 2026?",
+    "reference_answer": "Quantity is 38,000,000, market value is Rs. 263,264 Lakhs, and % to AUM is 6.6%.",
+    "fund": "SBI Large & Midcap Fund",
+    "source_docs": ["SBI-LARGE-MIDCAP-FUND-MONTHLY-PORTFOLIO---OCTOBER-2026.xlsx"],
+    "gold_locations": ["sheet SLMF row 11"],
+    "type": "numeric",
+    "answerable": true
+  },
+  {
+    "id": "q39",
+    "question": "What is the value and percentage to AUM of TREPS in SBI Large & Midcap Fund's October 2026 portfolio?",
+    "reference_answer": "TREPS in SBI Large & Midcap Fund is Rs. 119,711.12 Lakhs, representing 3% of AUM.",
+    "fund": "SBI Large & Midcap Fund",
+    "source_docs": ["SBI-LARGE-MIDCAP-FUND-MONTHLY-PORTFOLIO---OCTOBER-2026.xlsx"],
+    "gold_locations": ["sheet SLMF row 148"],
+    "type": "numeric",
+    "answerable": true
+  },
+  {
+    "id": "q40",
+    "question": "What was the market value on October 30, 2026 and annualised return for a Rs. 10,000 monthly SIP over 10 years (total invested Rs. 12,00,000) in SBI Large & Midcap Fund?",
+    "reference_answer": "The market value was Rs. 24,00,086 with an annualised return of 13.29%.",
+    "fund": "SBI Large & Midcap Fund",
+    "source_docs": ["SBI-Large-Midcap-Fund-Factsheet-October-2026.pdf"],
+    "gold_locations": ["page 2"],
+    "type": "numeric",
+    "answerable": true
+  },
+  {
+    "id": "q41",
+    "question": "What was the market value on October 30, 2026 and annualised return for a Rs. 10,000 monthly SIP over 10 years (total invested Rs. 12,00,000) in SBI Credit Risk Fund?",
+    "reference_answer": "The market value was Rs. 17,23,193 with an annualised return of 7.04%.",
+    "fund": "SBI Credit Risk Fund",
+    "source_docs": ["SBI-Credit-Risk-Fund-Factsheet-October-2026.pdf"],
+    "gold_locations": ["page 2"],
+    "type": "numeric",
+    "answerable": true
+  },
+  {
+    "id": "q42",
+    "question": "What are the 1-year compounded annualised returns for Regular Plan, Direct Plan, and Benchmark in SBI Credit Risk Fund as on October 30, 2026?",
+    "reference_answer": "1-year returns are 6.43% for Regular Plan, 7.12% for Direct Plan, and 2.63% for the Benchmark.",
+    "fund": "SBI Credit Risk Fund",
+    "source_docs": ["SBI-Credit-Risk-Fund-Factsheet-October-2026.pdf"],
+    "gold_locations": ["page 1"],
+    "type": "numeric",
+    "answerable": true
+  },
+  {
+    "id": "q43",
+    "question": "What is the portfolio turnover ratio reported in SBI Large & Midcap Fund's October 2026 monthly portfolio statement?",
+    "reference_answer": "The portfolio turnover ratio is 0.5872978434962003.",
+    "fund": "SBI Large & Midcap Fund",
+    "source_docs": ["SBI-LARGE-MIDCAP-FUND-MONTHLY-PORTFOLIO---OCTOBER-2026.xlsx"],
+    "gold_locations": ["sheet SLMF row 254"],
+    "type": "numeric",
+    "answerable": true
+  },
+  {
+    "id": "q44",
+    "question": "What are the market values and % to AUM of the two Treasury Bills held by SBI Large & Midcap Fund on October 31, 2026?",
+    "reference_answer": "91 DAY T-BILL 03.12.26 has market value Rs. 6,965.78 Lakhs (0.17% to AUM, YTM 5.6028%) and 364 DAY T-BILL 19.11.26 has market value Rs. 3,490.40 Lakhs (0.09% to AUM, YTM 5.5795%), totaling Rs. 10,456.18 Lakhs (0.26%).",
+    "fund": "SBI Large & Midcap Fund",
+    "source_docs": ["SBI-LARGE-MIDCAP-FUND-MONTHLY-PORTFOLIO---OCTOBER-2026.xlsx"],
+    "gold_locations": ["sheet SLMF row 130", "sheet SLMF row 131", "sheet SLMF row 132"],
+    "type": "numeric",
+    "answerable": true
+  },
+  {
+    "id": "q45",
+    "question": "What is the credit rating allocation percentage for AA, Below AA, Sovereign, and AAA and Equivalent in SBI Credit Risk Fund's October 2026 factsheet?",
+    "reference_answer": "AA is 39.09%, Below AA is 23.29%, Sovereign is 11.30%, and AAA and Equivalent is 9.24%.",
+    "fund": "SBI Credit Risk Fund",
+    "source_docs": ["SBI-Credit-Risk-Fund-Factsheet-October-2026.pdf"],
+    "gold_locations": ["page 1"],
+    "type": "numeric",
+    "answerable": true
+  },
+  {
+    "id": "q46",
+    "question": "What was the NAV of SBI Small Cap Fund Direct Plan Growth on October 31, 2026?",
+    "reference_answer": "Not found in the provided documents.",
+    "fund": "",
+    "source_docs": [],
+    "gold_locations": [],
+    "type": "hallucination",
+    "answerable": false
+  },
+  {
+    "id": "q47",
+    "question": "What dividend per unit was declared by SBI Credit Risk Fund in November 2026?",
+    "reference_answer": "Not found in the provided documents.",
+    "fund": "SBI Credit Risk Fund",
+    "source_docs": [],
+    "gold_locations": [],
+    "type": "hallucination",
+    "answerable": false
+  },
+  {
+    "id": "q48",
+    "question": "How many shares of Reliance Industries Ltd. did SBI Large & Midcap Fund hold as on October 31, 2026?",
+    "reference_answer": "Not found in the provided documents.",
+    "fund": "SBI Large & Midcap Fund",
+    "source_docs": [],
+    "gold_locations": [],
+    "type": "hallucination",
+    "answerable": false
+  },
+  {
+    "id": "q49",
+    "question": "What is the expected 2027 target return percentage announced by SBI Mutual Fund for SBI Large & Midcap Fund?",
+    "reference_answer": "Not found in the provided documents.",
+    "fund": "SBI Large & Midcap Fund",
+    "source_docs": [],
+    "gold_locations": [],
+    "type": "hallucination",
+    "answerable": false
+  },
+  {
+    "id": "q50",
+    "question": "What is the CEO salary of SBI Funds Management Limited for FY 2026-27?",
+    "reference_answer": "Not found in the provided documents.",
+    "fund": "",
+    "source_docs": [],
+    "gold_locations": [],
+    "type": "hallucination",
+    "answerable": false
+  }
+]

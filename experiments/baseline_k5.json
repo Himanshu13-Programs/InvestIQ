@@ -1,0 +1,1430 @@
+{
+  "summary": {
+    "collection": "mf_baseline",
+    "generator_model": "llama3.1:8b",
+    "top_k": 5,
+    "total_questions": 50,
+    "retrieval_overall": {
+      "count": 45,
+      "hit_rate": 0.5333,
+      "recall": 0.4556,
+      "precision": 0.1289,
+      "mrr": 0.2704,
+      "ndcg": 0.2962
+    },
+    "retrieval_by_type": {
+      "factual": {
+        "count": 15,
+        "hit_rate": 0.5333,
+        "recall": 0.4333,
+        "precision": 0.1333,
+        "mrr": 0.3289,
+        "ndcg": 0.3158
+      },
+      "reasoning": {
+        "count": 15,
+        "hit_rate": 0.6667,
+        "recall": 0.5667,
+        "precision": 0.16,
+        "mrr": 0.3356,
+        "ndcg": 0.3765
+      },
+      "multi-hop": {
+        "count": 5,
+        "hit_rate": 0.4,
+        "recall": 0.3,
+        "precision": 0.08,
+        "mrr": 0.1,
+        "ndcg": 0.1389
+      },
+      "numeric": {
+        "count": 10,
+        "hit_rate": 0.4,
+        "recall": 0.4,
+        "precision": 0.1,
+        "mrr": 0.17,
+        "ndcg": 0.2248
+      }
+    },
+    "generation_deterministic": {
+      "refusal_accuracy": 0.48,
+      "hallucination_refusal_accuracy": 1.0,
+      "numeric_exact_match": 0.275,
+      "avg_latency_ms": 26651.0,
+      "avg_prompt_tokens": 1417.0,
+      "avg_completion_tokens": 74.7
+    }
+  },
+  "results": [
+    {
+      "id": "q01",
+      "type": "factual",
+      "answerable": true,
+      "question": "What was SBI Large & Midcap Fund previously known as?",
+      "retrieval": {
+        "hit_rate": 1.0,
+        "recall": 1.0,
+        "precision": 0.2,
+        "mrr": 0.2,
+        "ndcg": 0.38685280723454163
+      },
+      "generation": {
+        "answer": "SBI Magnum Multiplier Fund",
+        "predicted_answerable": true,
+        "citations": [
+          {
+            "fund": "",
+            "source_file": "sid---sbi-large-midcap-fund.pdf",
+            "doc_type": "SID",
+            "as_on_date": "2025-10-31",
+            "location": "page 3"
+          }
+        ],
+        "latency_ms": 31102.0,
+        "prompt_tokens": 934,
+        "completion_tokens": 83,
+        "refusal_match": 1.0,
+        "numeric_exact_match": null
+      }
+    },
+    {
+      "id": "q02",
+      "type": "factual",
+      "answerable": true,
+      "question": "What is the benchmark index of SBI Large & Midcap Fund?",
+      "retrieval": {
+        "hit_rate": 1.0,
+        "recall": 0.5,
+        "precision": 0.2,
+        "mrr": 0.2,
+        "ndcg": 0.23719771276929622
+      },
+      "generation": {
+        "answer": "NIFTY Large Midcap 250 TRI",
+        "predicted_answerable": true,
+        "citations": [
+          {
+            "fund": "",
+            "source_file": "sid---sbi-large-midcap-fund.pdf",
+            "doc_type": "SID",
+            "as_on_date": "2025-10-31",
+            "location": "page 61"
+          },
+          {
+            "fund": "",
+            "source_file": "SBI-LARGE-MIDCAP-FUND-MONTHLY-PORTFOLIO---OCTOBER-2026.xlsx",
+            "doc_type": "portfolio",
+            "as_on_date": "2026-10-31",
+            "location": "sheet SLMF row 3"
+          }
+        ],
+        "latency_ms": 27744.8,
+        "prompt_tokens": 1129,
+        "completion_tokens": 159,
+        "refusal_match": 1.0,
+        "numeric_exact_match": null
+      }
+    },
+    {
+      "id": "q03",
+      "type": "factual",
+      "answerable": true,
+      "question": "Who is the Investor Relations / Customer Relations Officer of SBI Funds Management Ltd. listed in the SIDs?",
+      "retrieval": {
+        "hit_rate": 1.0,
+        "recall": 1.0,
+        "precision": 0.4,
+        "mrr": 1.0,
+        "ndcg": 1.0
+      },
+      "generation": {
+        "answer": "Mr. C A Santosh",
+        "predicted_answerable": true,
+        "citations": [
+          {
+            "fund": "",
+            "source_file": "sid---sbi-large-midcap-fund.pdf",
+            "doc_type": "SID",
+            "as_on_date": "2025-10-31",
+            "location": "page 5"
+          },
+          {
+            "fund": "",
+            "source_file": "sid---sbi-credit-risk-fund.pdf",
+            "doc_type": "SID",
+            "as_on_date": "2026-11-30",
+            "location": "page 7"
+          }
+        ],
+        "latency_ms": 26385.2,
+        "prompt_tokens": 1298,
+        "completion_tokens": 121,
+        "refusal_match": 1.0,
+        "numeric_exact_match": null
+      }
+    },
+    {
+      "id": "q04",
+      "type": "factual",
+      "answerable": true,
+      "question": "Who manages SBI Large & Midcap Fund and what are his educational qualifications?",
+      "retrieval": {
+        "hit_rate": 1.0,
+        "recall": 1.0,
+        "precision": 0.2,
+        "mrr": 0.2,
+        "ndcg": 0.38685280723454163
+      },
+      "generation": {
+        "answer": "Not found in the provided documents.",
+        "predicted_answerable": false,
+        "citations": [],
+        "latency_ms": 12404.5,
+        "prompt_tokens": 1136,
+        "completion_tokens": 28,
+        "refusal_match": 0.0,
+        "numeric_exact_match": null
+      }
+    },
+    {
+      "id": "q05",
+      "type": "factual",
+      "answerable": true,
+      "question": "Does SBI Large & Midcap Fund undertake segregated portfolio or swing pricing?",
+      "retrieval": {
+        "hit_rate": 1.0,
+        "recall": 1.0,
+        "precision": 0.2,
+        "mrr": 1.0,
+        "ndcg": 1.0
+      },
+      "generation": {
+        "answer": "No",
+        "predicted_answerable": true,
+        "citations": [
+          {
+            "fund": "SBI Large & Midcap Fund",
+            "source_file": "sid---sbi-large-midcap-fund.pdf",
+            "doc_type": "SID",
+            "as_on_date": "2025-10-31",
+            "location": "page 5"
+          }
+        ],
+        "latency_ms": 29692.1,
+        "prompt_tokens": 1278,
+        "completion_tokens": 91,
+        "refusal_match": 1.0,
+        "numeric_exact_match": null
+      }
+    },
+    {
+      "id": "q06",
+      "type": "factual",
+      "answerable": true,
+      "question": "What is the exit load structure for SBI Large & Midcap Fund?",
+      "retrieval": {
+        "hit_rate": 0.0,
+        "recall": 0.0,
+        "precision": 0.0,
+        "mrr": 0.0,
+        "ndcg": 0.0
+      },
+      "generation": {
+        "answer": "Not found in the provided documents.",
+        "predicted_answerable": false,
+        "citations": [],
+        "latency_ms": 14296.1,
+        "prompt_tokens": 1111,
+        "completion_tokens": 28,
+        "refusal_match": 0.0,
+        "numeric_exact_match": null
+      }
+    },
+    {
+      "id": "q07",
+      "type": "factual",
+      "answerable": true,
+      "question": "What are the former scheme names of SBI Credit Risk Fund during its restructuring history?",
+      "retrieval": {
+        "hit_rate": 1.0,
+        "recall": 1.0,
+        "precision": 0.2,
+        "mrr": 0.3333333333333333,
+        "ndcg": 0.5
+      },
+      "generation": {
+        "answer": "SBI Magnum Income Fund \u2013 Floating Rate Plan \u2013 Long Term Plan and SBI Corporate Bond Fund",
+        "predicted_answerable": true,
+        "citations": [
+          {
+            "fund": "",
+            "source_file": "sid---sbi-credit-risk-fund.pdf",
+            "doc_type": "SID",
+            "as_on_date": "2026-11-30",
+            "location": "page 3"
+          },
+          {
+            "fund": "",
+            "source_file": "sid---sbi-credit-risk-fund.pdf",
+            "doc_type": "SID",
+            "as_on_date": "2026-11-30",
+            "location": "page 27"
+          }
+        ],
+        "latency_ms": 42165.1,
+        "prompt_tokens": 1303,
+        "completion_tokens": 147,
+        "refusal_match": 1.0,
+        "numeric_exact_match": null
+      }
+    },
+    {
+      "id": "q08",
+      "type": "factual",
+      "answerable": true,
+      "question": "What is the Potential Risk Class (PRC) matrix classification of SBI Credit Risk Fund?",
+      "retrieval": {
+        "hit_rate": 1.0,
+        "recall": 0.5,
+        "precision": 0.4,
+        "mrr": 1.0,
+        "ndcg": 0.6131471927654584
+      },
+      "generation": {
+        "answer": "Credit Risk\uf0e0 Relatively Low (Class A), Moderate (Class B), Relatively High (Class C)",
+        "predicted_answerable": true,
+        "citations": [
+          {
+            "fund": "",
+            "source_file": "SBI-Credit-Risk-Fund-Factsheet-October-2026.pdf",
+            "doc_type": "factsheet",
+            "as_on_date": "2026-10-30",
+            "location": "page 2"
+          },
+          {
+            "fund": "",
+            "source_file": "SBI-Credit-Risk-Fund-Factsheet-October-2026.pdf",
+            "doc_type": "factsheet",
+            "as_on_date": "2026-10-30",
+            "location": "page 2"
+          }
+        ],
+        "latency_ms": 47609.7,
+        "prompt_tokens": 1408,
+        "completion_tokens": 153,
+        "refusal_match": 1.0,
+        "numeric_exact_match": null
+      }
+    },
+    {
+      "id": "q09",
+      "type": "factual",
+      "answerable": true,
+      "question": "Who are the fund manager and co-fund manager of SBI Credit Risk Fund?",
+      "retrieval": {
+        "hit_rate": 1.0,
+        "recall": 0.5,
+        "precision": 0.2,
+        "mrr": 1.0,
+        "ndcg": 0.6131471927654584
+      },
+      "generation": {
+        "answer": "Prashanth Sridhar",
+        "predicted_answerable": true,
+        "citations": [
+          {
+            "fund": "",
+            "source_file": "sid---sbi-credit-risk-fund.pdf",
+            "doc_type": "SID",
+            "as_on_date": "2026-11-30",
+            "location": "page 16"
+          },
+          {
+            "fund": "",
+            "source_file": "SBI-CREDIT-RISK-FUND-MONTHLY-PORTFOLIO---OCTOBER-2026.xlsx",
+            "doc_type": "portfolio",
+            "as_on_date": "2026-10-31",
+            "location": "sheet SCRF row 3"
+          },
+          {
+            "fund": "",
+            "source_file": "sid---sbi-credit-risk-fund.pdf",
+            "doc_type": "SID",
+            "as_on_date": "2026-11-30",
+            "location": "page 19"
+          }
+        ],
+        "latency_ms": 57051.6,
+        "prompt_tokens": 1110,
+        "completion_tokens": 205,
+        "refusal_match": 1.0,
+        "numeric_exact_match": null
+      }
+    },
+    {
+      "id": "q10",
+      "type": "factual",
+      "answerable": true,
+      "question": "What is the exit load structure of SBI Credit Risk Fund?",
+      "retrieval": {
+        "hit_rate": 0.0,
+        "recall": 0.0,
+        "precision": 0.0,
+        "mrr": 0.0,
+        "ndcg": 0.0
+      },
+      "generation": {
+        "answer": "Not found in the provided documents.",
+        "predicted_answerable": false,
+        "citations": [],
+        "latency_ms": 20294.3,
+        "prompt_tokens": 1821,
+        "completion_tokens": 28,
+        "refusal_match": 0.0,
+        "numeric_exact_match": null
+      }
+    },
+    {
+      "id": "q11",
+      "type": "factual",
+      "answerable": true,
+      "question": "What is the ISIN and industry classification of HDFC Bank Ltd. in SBI Large & Midcap Fund's October 2026 portfolio?",
+      "retrieval": {
+        "hit_rate": 0.0,
+        "recall": 0.0,
+        "precision": 0.0,
+        "mrr": 0.0,
+        "ndcg": 0.0
+      },
+      "generation": {
+        "answer": "Not found in the provided documents.",
+        "predicted_answerable": false,
+        "citations": [],
+        "latency_ms": 18771.0,
+        "prompt_tokens": 1677,
+        "completion_tokens": 28,
+        "refusal_match": 0.0,
+        "numeric_exact_match": null
+      }
+    },
+    {
+      "id": "q12",
+      "type": "factual",
+      "answerable": true,
+      "question": "Which foreign security is held by SBI Large & Midcap Fund as on October 31, 2026?",
+      "retrieval": {
+        "hit_rate": 0.0,
+        "recall": 0.0,
+        "precision": 0.0,
+        "mrr": 0.0,
+        "ndcg": 0.0
+      },
+      "generation": {
+        "answer": "Not found in the provided documents.",
+        "predicted_answerable": false,
+        "citations": [],
+        "latency_ms": 13091.6,
+        "prompt_tokens": 953,
+        "completion_tokens": 28,
+        "refusal_match": 0.0,
+        "numeric_exact_match": null
+      }
+    },
+    {
+      "id": "q13",
+      "type": "factual",
+      "answerable": true,
+      "question": "Which security is the largest holding in SBI Credit Risk Fund's October 2026 portfolio and what is its credit rating?",
+      "retrieval": {
+        "hit_rate": 0.0,
+        "recall": 0.0,
+        "precision": 0.0,
+        "mrr": 0.0,
+        "ndcg": 0.0
+      },
+      "generation": {
+        "answer": "Not found in the provided documents.",
+        "predicted_answerable": false,
+        "citations": [],
+        "latency_ms": 18269.2,
+        "prompt_tokens": 1697,
+        "completion_tokens": 28,
+        "refusal_match": 0.0,
+        "numeric_exact_match": null
+      }
+    },
+    {
+      "id": "q14",
+      "type": "factual",
+      "answerable": true,
+      "question": "Which security had a credit rating upgrade in SBI Credit Risk Fund's October 2026 factsheet?",
+      "retrieval": {
+        "hit_rate": 0.0,
+        "recall": 0.0,
+        "precision": 0.0,
+        "mrr": 0.0,
+        "ndcg": 0.0
+      },
+      "generation": {
+        "answer": "Aadhar Housing Finance Ltd. NCD ISD 270824 Mat 021227",
+        "predicted_answerable": true,
+        "citations": [
+          {
+            "fund": "",
+            "source_file": "HDFC MF Factsheet - 31st Oct 2026.pdf",
+            "doc_type": "factsheet",
+            "as_on_date": "2026-10-31",
+            "location": "page 107"
+          }
+        ],
+        "latency_ms": 32422.6,
+        "prompt_tokens": 1425,
+        "completion_tokens": 100,
+        "refusal_match": 1.0,
+        "numeric_exact_match": null
+      }
+    },
+    {
+      "id": "q15",
+      "type": "factual",
+      "answerable": true,
+      "question": "What securities were newly added to SBI Large & Midcap Fund in October 2026 according to the factsheet?",
+      "retrieval": {
+        "hit_rate": 0.0,
+        "recall": 0.0,
+        "precision": 0.0,
+        "mrr": 0.0,
+        "ndcg": 0.0
+      },
+      "generation": {
+        "answer": "Not found in the provided documents.",
+        "predicted_answerable": false,
+        "citations": [],
+        "latency_ms": 16563.1,
+        "prompt_tokens": 1437,
+        "completion_tokens": 28,
+        "refusal_match": 0.0,
+        "numeric_exact_match": null
+      }
+    },
+    {
+      "id": "q16",
+      "type": "reasoning",
+      "answerable": true,
+      "question": "If an investor submits an application in SBI Large & Midcap Fund without specifying Growth or IDCW, or without specifying an IDCW sub-option, what defaults apply?",
+      "retrieval": {
+        "hit_rate": 0.0,
+        "recall": 0.0,
+        "precision": 0.0,
+        "mrr": 0.0,
+        "ndcg": 0.0
+      },
+      "generation": {
+        "answer": "The default will be treated as 'Growth' for 'Growth' or 'IDCW' option, and the default will be treated as 'IDCW Payout' for 'IDCW' option.",
+        "predicted_answerable": true,
+        "citations": [
+          {
+            "fund": "",
+            "source_file": "sid---sbi-large-midcap-fund.pdf",
+            "doc_type": "SID",
+            "as_on_date": "2025-10-31",
+            "location": "page 46"
+          },
+          {
+            "fund": "",
+            "source_file": "sid---sbi-large-midcap-fund.pdf",
+            "doc_type": "SID",
+            "as_on_date": "2025-10-31",
+            "location": "page 66"
+          }
+        ],
+        "latency_ms": 50492.2,
+        "prompt_tokens": 1544,
+        "completion_tokens": 171,
+        "refusal_match": 1.0,
+        "numeric_exact_match": null
+      }
+    },
+    {
+      "id": "q17",
+      "type": "reasoning",
+      "answerable": true,
+      "question": "How does the default IDCW sub-option differ between SBI Large & Midcap Fund and SBI Credit Risk Fund?",
+      "retrieval": {
+        "hit_rate": 0.0,
+        "recall": 0.0,
+        "precision": 0.0,
+        "mrr": 0.0,
+        "ndcg": 0.0
+      },
+      "generation": {
+        "answer": "Not found in the provided documents.",
+        "predicted_answerable": false,
+        "citations": [],
+        "latency_ms": 13780.5,
+        "prompt_tokens": 977,
+        "completion_tokens": 28,
+        "refusal_match": 0.0,
+        "numeric_exact_match": null
+      }
+    },
+    {
+      "id": "q18",
+      "type": "reasoning",
+      "answerable": true,
+      "question": "If an investor switches from Regular Plan to Direct Plan within SBI Large & Midcap Fund within 15 days of allotment, will exit load be charged?",
+      "retrieval": {
+        "hit_rate": 1.0,
+        "recall": 1.0,
+        "precision": 0.2,
+        "mrr": 1.0,
+        "ndcg": 1.0
+      },
+      "generation": {
+        "answer": "Not found in the provided documents.",
+        "predicted_answerable": false,
+        "citations": [],
+        "latency_ms": 18636.9,
+        "prompt_tokens": 1680,
+        "completion_tokens": 28,
+        "refusal_match": 0.0,
+        "numeric_exact_match": null
+      }
+    },
+    {
+      "id": "q19",
+      "type": "reasoning",
+      "answerable": true,
+      "question": "If an investor redeems Rs. 1,00,000 from SBI Credit Risk Fund 18 months after allotment, how is the exit load applied?",
+      "retrieval": {
+        "hit_rate": 0.0,
+        "recall": 0.0,
+        "precision": 0.0,
+        "mrr": 0.0,
+        "ndcg": 0.0
+      },
+      "generation": {
+        "answer": "Not found in the provided documents.",
+        "predicted_answerable": false,
+        "citations": [],
+        "latency_ms": 24726.2,
+        "prompt_tokens": 1852,
+        "completion_tokens": 28,
+        "refusal_match": 0.0,
+        "numeric_exact_match": null
+      }
+    },
+    {
+      "id": "q20",
+      "type": "reasoning",
+      "answerable": true,
+      "question": "Is SBI Large & Midcap Fund's October 2026 large-cap and mid-cap allocation compliant with its SID indicative asset allocation limits?",
+      "retrieval": {
+        "hit_rate": 1.0,
+        "recall": 0.5,
+        "precision": 0.2,
+        "mrr": 0.2,
+        "ndcg": 0.23719771276929622
+      },
+      "generation": {
+        "answer": "Not found in the provided documents.",
+        "predicted_answerable": false,
+        "citations": [],
+        "latency_ms": 17626.0,
+        "prompt_tokens": 1404,
+        "completion_tokens": 28,
+        "refusal_match": 0.0,
+        "numeric_exact_match": null
+      }
+    },
+    {
+      "id": "q21",
+      "type": "reasoning",
+      "answerable": true,
+      "question": "Why are SBI Credit Risk Fund and SBI Large & Midcap Fund treated differently regarding segregated portfolio and swing pricing disclosures?",
+      "retrieval": {
+        "hit_rate": 1.0,
+        "recall": 0.5,
+        "precision": 0.2,
+        "mrr": 0.5,
+        "ndcg": 0.38685280723454163
+      },
+      "generation": {
+        "answer": "Not found in the provided documents.",
+        "predicted_answerable": false,
+        "citations": [],
+        "latency_ms": 14781.9,
+        "prompt_tokens": 1095,
+        "completion_tokens": 28,
+        "refusal_match": 0.0,
+        "numeric_exact_match": null
+      }
+    },
+    {
+      "id": "q22",
+      "type": "reasoning",
+      "answerable": true,
+      "question": "In SBI Credit Risk Fund, if a passive breach of asset allocation occurs, what is the timeline to rebalance and when can it be extended?",
+      "retrieval": {
+        "hit_rate": 1.0,
+        "recall": 1.0,
+        "precision": 0.2,
+        "mrr": 0.25,
+        "ndcg": 0.43067655807339306
+      },
+      "generation": {
+        "answer": "In case of a passive breach of asset allocation, the fund manager is required to rebalance within 30 business days from the date of deviation.",
+        "predicted_answerable": true,
+        "citations": [
+          {
+            "fund": "",
+            "source_file": "sid---sbi-credit-risk-fund.pdf",
+            "doc_type": "SID",
+            "as_on_date": "2026-11-30",
+            "location": "page 13"
+          }
+        ],
+        "latency_ms": 36614.5,
+        "prompt_tokens": 1609,
+        "completion_tokens": 104,
+        "refusal_match": 1.0,
+        "numeric_exact_match": null
+      }
+    },
+    {
+      "id": "q23",
+      "type": "reasoning",
+      "answerable": true,
+      "question": "What happens if SBI Credit Risk Fund's AUM decreases after making a contribution to Corporate Debt Market Development Fund (CDMDF) units?",
+      "retrieval": {
+        "hit_rate": 1.0,
+        "recall": 1.0,
+        "precision": 0.2,
+        "mrr": 0.3333333333333333,
+        "ndcg": 0.5
+      },
+      "generation": {
+        "answer": "There shall be no return or redemption from CDMDF.",
+        "predicted_answerable": true,
+        "citations": [
+          {
+            "fund": "SBI Credit Risk Fund",
+            "source_file": "sid---sbi-credit-risk-fund.pdf",
+            "doc_type": "SID",
+            "as_on_date": "2026-11-30",
+            "location": "page 32"
+          },
+          {
+            "fund": "SBI Credit Risk Fund",
+            "source_file": "sid---sbi-credit-risk-fund.pdf",
+            "doc_type": "SID",
+            "as_on_date": "2026-11-30",
+            "location": "page 13"
+          },
+          {
+            "fund": "SBI Credit Risk Fund",
+            "source_file": "sid---sbi-credit-risk-fund.pdf",
+            "doc_type": "SID",
+            "as_on_date": "2026-11-30",
+            "location": "page 11"
+          },
+          {
+            "fund": "SBI Credit Risk Fund",
+            "source_file": "sid---sbi-credit-risk-fund.pdf",
+            "doc_type": "SID",
+            "as_on_date": "2026-11-30",
+            "location": "page 19"
+          },
+          {
+            "fund": "SBI Credit Risk Fund",
+            "source_file": "sid---sbi-credit-risk-fund.pdf",
+            "doc_type": "SID",
+            "as_on_date": "2026-11-30",
+            "location": "page 13"
+          }
+        ],
+        "latency_ms": 93173.0,
+        "prompt_tokens": 1676,
+        "completion_tokens": 350,
+        "refusal_match": 1.0,
+        "numeric_exact_match": null
+      }
+    },
+    {
+      "id": "q24",
+      "type": "reasoning",
+      "answerable": true,
+      "question": "Why does SBI Large & Midcap Fund have a 10:00 a.m. next-business-day NAV disclosure time mentioned alongside 11:00 p.m. same-day?",
+      "retrieval": {
+        "hit_rate": 1.0,
+        "recall": 0.5,
+        "precision": 0.2,
+        "mrr": 0.25,
+        "ndcg": 0.2640681225725909
+      },
+      "generation": {
+        "answer": "In case NAV of Corporate Debt Market Development Fund (\u2018CDMDF\u2019) units is not available by 9:30 p.m. of same Business Day, NAV declaration timing for Mutual Fund Schemes holding units of CDMDF shall be 10 a.m. on next business day instead of 11 p.m. on same Business Day.",
+        "predicted_answerable": true,
+        "citations": [
+          {
+            "fund": "SBI Credit Risk Fund",
+            "source_file": "sid---sbi-credit-risk-fund.pdf",
+            "doc_type": "SID",
+            "as_on_date": "2026-11-30",
+            "location": "page 20"
+          }
+        ],
+        "latency_ms": 43569.0,
+        "prompt_tokens": 1288,
+        "completion_tokens": 155,
+        "refusal_match": 1.0,
+        "numeric_exact_match": null
+      }
+    },
+    {
+      "id": "q25",
+      "type": "reasoning",
+      "answerable": true,
+      "question": "Can SBI Credit Risk Fund invest in AA+ rated corporate bonds as its predominant holdings?",
+      "retrieval": {
+        "hit_rate": 1.0,
+        "recall": 1.0,
+        "precision": 0.6,
+        "mrr": 1.0,
+        "ndcg": 0.9674679834891693
+      },
+      "generation": {
+        "answer": "No",
+        "predicted_answerable": true,
+        "citations": [
+          {
+            "fund": "",
+            "source_file": "sid---sbi-credit-risk-fund.pdf",
+            "doc_type": "SID",
+            "as_on_date": "2026-11-30",
+            "location": "page 17"
+          },
+          {
+            "fund": "",
+            "source_file": "SBI-Credit-Risk-Fund-Factsheet-October-2026.pdf",
+            "doc_type": "factsheet",
+            "as_on_date": "2026-10-30",
+            "location": "page 1"
+          }
+        ],
+        "latency_ms": 37740.4,
+        "prompt_tokens": 1328,
+        "completion_tokens": 123,
+        "refusal_match": 1.0,
+        "numeric_exact_match": null
+      }
+    },
+    {
+      "id": "q26",
+      "type": "reasoning",
+      "answerable": true,
+      "question": "Based on the October 2026 factsheet, did SBI Large & Midcap Fund outperform its benchmark NIFTY Large MidCap 250 TRI over 1, 3, and 5 years under the Direct Plan?",
+      "retrieval": {
+        "hit_rate": 1.0,
+        "recall": 1.0,
+        "precision": 0.2,
+        "mrr": 1.0,
+        "ndcg": 1.0
+      },
+      "generation": {
+        "answer": "Not found in the provided documents.",
+        "predicted_answerable": false,
+        "citations": [],
+        "latency_ms": 23918.3,
+        "prompt_tokens": 1974,
+        "completion_tokens": 28,
+        "refusal_match": 0.0,
+        "numeric_exact_match": null
+      }
+    },
+    {
+      "id": "q27",
+      "type": "reasoning",
+      "answerable": true,
+      "question": "Why are unlisted equity holdings like Manpasand Beverages Ltd. shown with 0 market value and '#' in the % to AUM column of SBI Large & Midcap Fund's portfolio?",
+      "retrieval": {
+        "hit_rate": 0.0,
+        "recall": 0.0,
+        "precision": 0.0,
+        "mrr": 0.0,
+        "ndcg": 0.0
+      },
+      "generation": {
+        "answer": "Not found in the provided documents.",
+        "predicted_answerable": false,
+        "citations": [],
+        "latency_ms": 14721.6,
+        "prompt_tokens": 1051,
+        "completion_tokens": 28,
+        "refusal_match": 0.0,
+        "numeric_exact_match": null
+      }
+    },
+    {
+      "id": "q28",
+      "type": "reasoning",
+      "answerable": true,
+      "question": "How is the Total Expense Ratio (TER) different from the Base Expense Ratio (BER) as explained in the factsheets?",
+      "retrieval": {
+        "hit_rate": 1.0,
+        "recall": 1.0,
+        "precision": 0.2,
+        "mrr": 0.25,
+        "ndcg": 0.43067655807339306
+      },
+      "generation": {
+        "answer": "The Total Expense Ratio (TER) is different from the Base Expense Ratio (BER) in that TER includes additional expenses such as brokerage cost, transaction cost, and statutory levies, whereas BER only includes the recurring expenses for operating the scheme, excluding statutory levies and transaction cost.",
+        "predicted_answerable": true,
+        "citations": [
+          {
+            "fund": "HDFC Mutual Fund",
+            "source_file": "HDFC MF Factsheet - 31st Oct 2026.pdf",
+            "doc_type": "factsheet",
+            "as_on_date": "2026-10-31",
+            "location": "page 2"
+          },
+          {
+            "fund": "SBI Large & Midcap Fund",
+            "source_file": "SBI-Large-Midcap-Fund-Factsheet-October-2026.pdf",
+            "doc_type": "factsheet",
+            "as_on_date": "2026-10-30",
+            "location": "page 1"
+          }
+        ],
+        "latency_ms": 118827.8,
+        "prompt_tokens": 1452,
+        "completion_tokens": 222,
+        "refusal_match": 1.0,
+        "numeric_exact_match": null
+      }
+    },
+    {
+      "id": "q29",
+      "type": "reasoning",
+      "answerable": true,
+      "question": "What happens if an investor submits multiple purchase applications exceeding Rs. 10 crores in SBI Credit Risk Fund?",
+      "retrieval": {
+        "hit_rate": 1.0,
+        "recall": 1.0,
+        "precision": 0.2,
+        "mrr": 0.25,
+        "ndcg": 0.43067655807339306
+      },
+      "generation": {
+        "answer": "The AMC reserves the right to reject / compulsorily redeem units without any notice to the investor at applicable NAV, in case of multiple applications / transactions submitted by Investors amounting to more than Rs. 10 crores.",
+        "predicted_answerable": true,
+        "citations": [
+          {
+            "fund": "",
+            "source_file": "sid---sbi-credit-risk-fund.pdf",
+            "doc_type": "SID",
+            "as_on_date": "2026-11-30",
+            "location": "page 53"
+          }
+        ],
+        "latency_ms": 76317.7,
+        "prompt_tokens": 1523,
+        "completion_tokens": 120,
+        "refusal_match": 1.0,
+        "numeric_exact_match": null
+      }
+    },
+    {
+      "id": "q30",
+      "type": "reasoning",
+      "answerable": true,
+      "question": "In SBI Credit Risk Fund's SID, why does the AMC recommend investors consider unadjusted portfolio maturity in addition to duration?",
+      "retrieval": {
+        "hit_rate": 0.0,
+        "recall": 0.0,
+        "precision": 0.0,
+        "mrr": 0.0,
+        "ndcg": 0.0
+      },
+      "generation": {
+        "answer": "Not found in the provided documents.",
+        "predicted_answerable": false,
+        "citations": [],
+        "latency_ms": 45158.7,
+        "prompt_tokens": 1632,
+        "completion_tokens": 28,
+        "refusal_match": 0.0,
+        "numeric_exact_match": null
+      }
+    },
+    {
+      "id": "q31",
+      "type": "multi-hop",
+      "answerable": true,
+      "question": "Compare the Direct Plan Growth NAV change from September 30, 2026 to October 31, 2026 between SBI Large & Midcap Fund and SBI Credit Risk Fund using their monthly portfolios.",
+      "retrieval": {
+        "hit_rate": 0.0,
+        "recall": 0.0,
+        "precision": 0.0,
+        "mrr": 0.0,
+        "ndcg": 0.0
+      },
+      "generation": {
+        "answer": "Not found in the provided documents.",
+        "predicted_answerable": false,
+        "citations": [],
+        "latency_ms": 33884.8,
+        "prompt_tokens": 1859,
+        "completion_tokens": 28,
+        "refusal_match": 0.0,
+        "numeric_exact_match": null
+      }
+    },
+    {
+      "id": "q32",
+      "type": "multi-hop",
+      "answerable": true,
+      "question": "What is the combined total AUM (in Rs. Lakhs and Rs. Crores) of SBI Large & Midcap Fund and SBI Credit Risk Fund as of October 2026?",
+      "retrieval": {
+        "hit_rate": 0.0,
+        "recall": 0.0,
+        "precision": 0.0,
+        "mrr": 0.0,
+        "ndcg": 0.0
+      },
+      "generation": {
+        "answer": "Not found in the provided documents.",
+        "predicted_answerable": false,
+        "citations": [],
+        "latency_ms": 7106.8,
+        "prompt_tokens": 1164,
+        "completion_tokens": 28,
+        "refusal_match": 0.0,
+        "numeric_exact_match": null
+      }
+    },
+    {
+      "id": "q33",
+      "type": "multi-hop",
+      "answerable": true,
+      "question": "Which securities were deleted or reduced from SBI Large & Midcap Fund in October 2026 according to the factsheet, and what is the current % to AUM of Indus Towers Ltd. in the portfolio Excel?",
+      "retrieval": {
+        "hit_rate": 0.0,
+        "recall": 0.0,
+        "precision": 0.0,
+        "mrr": 0.0,
+        "ndcg": 0.0
+      },
+      "generation": {
+        "answer": "Not found in the provided documents.",
+        "predicted_answerable": false,
+        "citations": [],
+        "latency_ms": 8631.3,
+        "prompt_tokens": 1732,
+        "completion_tokens": 28,
+        "refusal_match": 0.0,
+        "numeric_exact_match": null
+      }
+    },
+    {
+      "id": "q34",
+      "type": "multi-hop",
+      "answerable": true,
+      "question": "How does SBI Credit Risk Fund's actual CDMDF investment percentage in the October 2026 portfolio compare to the 25 bps target mentioned in the SID?",
+      "retrieval": {
+        "hit_rate": 1.0,
+        "recall": 0.5,
+        "precision": 0.2,
+        "mrr": 0.25,
+        "ndcg": 0.2640681225725909
+      },
+      "generation": {
+        "answer": "Not found in the provided documents.",
+        "predicted_answerable": false,
+        "citations": [],
+        "latency_ms": 7768.7,
+        "prompt_tokens": 1721,
+        "completion_tokens": 28,
+        "refusal_match": 0.0,
+        "numeric_exact_match": null
+      }
+    },
+    {
+      "id": "q35",
+      "type": "multi-hop",
+      "answerable": true,
+      "question": "Compare the Regular Plan and Direct Plan TERs of SBI Large & Midcap Fund and SBI Credit Risk Fund in October 2026, and identify which scheme has a lower Direct Plan TER.",
+      "retrieval": {
+        "hit_rate": 1.0,
+        "recall": 1.0,
+        "precision": 0.2,
+        "mrr": 0.25,
+        "ndcg": 0.43067655807339306
+      },
+      "generation": {
+        "answer": "Not found in the provided documents.",
+        "predicted_answerable": false,
+        "citations": [],
+        "latency_ms": 8932.6,
+        "prompt_tokens": 1836,
+        "completion_tokens": 28,
+        "refusal_match": 0.0,
+        "numeric_exact_match": null
+      }
+    },
+    {
+      "id": "q36",
+      "type": "numeric",
+      "answerable": true,
+      "question": "What are the Standard Deviation, Beta, Sharpe Ratio, and Information Ratio of SBI Large & Midcap Fund as on October 30, 2026?",
+      "retrieval": {
+        "hit_rate": 1.0,
+        "recall": 1.0,
+        "precision": 0.2,
+        "mrr": 0.2,
+        "ndcg": 0.38685280723454163
+      },
+      "generation": {
+        "answer": "13.90%, 0.83, 0.41, -0.21",
+        "predicted_answerable": true,
+        "citations": [
+          {
+            "fund": "SBI Large & Midcap Fund",
+            "source_file": "SBI-Large-Midcap-Fund-Factsheet-October-2026.pdf",
+            "doc_type": "factsheet",
+            "as_on_date": "2026-10-30",
+            "location": "page 1"
+          }
+        ],
+        "latency_ms": 20137.4,
+        "prompt_tokens": 1475,
+        "completion_tokens": 116,
+        "refusal_match": 1.0,
+        "numeric_exact_match": 1.0
+      }
+    },
+    {
+      "id": "q37",
+      "type": "numeric",
+      "answerable": true,
+      "question": "What are the Modified Duration, Average Maturity, Macaulay Duration, and Yield to Maturity (YTM) of SBI Credit Risk Fund in the October 2026 factsheet?",
+      "retrieval": {
+        "hit_rate": 0.0,
+        "recall": 0.0,
+        "precision": 0.0,
+        "mrr": 0.0,
+        "ndcg": 0.0
+      },
+      "generation": {
+        "answer": "Not found in the provided documents.",
+        "predicted_answerable": false,
+        "citations": [],
+        "latency_ms": 9866.1,
+        "prompt_tokens": 1989,
+        "completion_tokens": 28,
+        "refusal_match": 0.0,
+        "numeric_exact_match": 0.0
+      }
+    },
+    {
+      "id": "q38",
+      "type": "numeric",
+      "answerable": true,
+      "question": "What is the quantity, market value (Rs. in Lakhs), and % to AUM of HDFC Bank Ltd. in SBI Large & Midcap Fund as on October 31, 2026?",
+      "retrieval": {
+        "hit_rate": 0.0,
+        "recall": 0.0,
+        "precision": 0.0,
+        "mrr": 0.0,
+        "ndcg": 0.0
+      },
+      "generation": {
+        "answer": "Not found in the provided documents.",
+        "predicted_answerable": false,
+        "citations": [],
+        "latency_ms": 9646.1,
+        "prompt_tokens": 1772,
+        "completion_tokens": 28,
+        "refusal_match": 0.0,
+        "numeric_exact_match": 0.0
+      }
+    },
+    {
+      "id": "q39",
+      "type": "numeric",
+      "answerable": true,
+      "question": "What is the value and percentage to AUM of TREPS in SBI Large & Midcap Fund's October 2026 portfolio?",
+      "retrieval": {
+        "hit_rate": 0.0,
+        "recall": 0.0,
+        "precision": 0.0,
+        "mrr": 0.0,
+        "ndcg": 0.0
+      },
+      "generation": {
+        "answer": "Not found in the provided documents.",
+        "predicted_answerable": false,
+        "citations": [],
+        "latency_ms": 7451.8,
+        "prompt_tokens": 918,
+        "completion_tokens": 28,
+        "refusal_match": 0.0,
+        "numeric_exact_match": 0.0
+      }
+    },
+    {
+      "id": "q40",
+      "type": "numeric",
+      "answerable": true,
+      "question": "What was the market value on October 30, 2026 and annualised return for a Rs. 10,000 monthly SIP over 10 years (total invested Rs. 12,00,000) in SBI Large & Midcap Fund?",
+      "retrieval": {
+        "hit_rate": 1.0,
+        "recall": 1.0,
+        "precision": 0.2,
+        "mrr": 1.0,
+        "ndcg": 1.0
+      },
+      "generation": {
+        "answer": "Market Value as on October 30, 2026 (\u20b9.) = 58,05,193, Annualised return = 14.31%",
+        "predicted_answerable": true,
+        "citations": [
+          {
+            "fund": "SBI Large & Midcap Fund",
+            "source_file": "SBI-Large-Midcap-Fund-Factsheet-October-2026.pdf",
+            "doc_type": "factsheet",
+            "as_on_date": "2026-10-30",
+            "location": "page 2"
+          },
+          {
+            "fund": "SBI Large & Midcap Fund",
+            "source_file": "SBI-Large-Midcap-Fund-Factsheet-October-2026.pdf",
+            "doc_type": "factsheet",
+            "as_on_date": "2026-10-30",
+            "location": "page 1"
+          }
+        ],
+        "latency_ms": 47962.1,
+        "prompt_tokens": 1917,
+        "completion_tokens": 203,
+        "refusal_match": 1.0,
+        "numeric_exact_match": 0.0
+      }
+    },
+    {
+      "id": "q41",
+      "type": "numeric",
+      "answerable": true,
+      "question": "What was the market value on October 30, 2026 and annualised return for a Rs. 10,000 monthly SIP over 10 years (total invested Rs. 12,00,000) in SBI Credit Risk Fund?",
+      "retrieval": {
+        "hit_rate": 0.0,
+        "recall": 0.0,
+        "precision": 0.0,
+        "mrr": 0.0,
+        "ndcg": 0.0
+      },
+      "generation": {
+        "answer": "Not found in the provided documents.",
+        "predicted_answerable": false,
+        "citations": [],
+        "latency_ms": 8895.7,
+        "prompt_tokens": 1625,
+        "completion_tokens": 28,
+        "refusal_match": 0.0,
+        "numeric_exact_match": 0.0
+      }
+    },
+    {
+      "id": "q42",
+      "type": "numeric",
+      "answerable": true,
+      "question": "What are the 1-year compounded annualised returns for Regular Plan, Direct Plan, and Benchmark in SBI Credit Risk Fund as on October 30, 2026?",
+      "retrieval": {
+        "hit_rate": 0.0,
+        "recall": 0.0,
+        "precision": 0.0,
+        "mrr": 0.0,
+        "ndcg": 0.0
+      },
+      "generation": {
+        "answer": "Not found in the provided documents.",
+        "predicted_answerable": false,
+        "citations": [],
+        "latency_ms": 9549.0,
+        "prompt_tokens": 1958,
+        "completion_tokens": 28,
+        "refusal_match": 0.0,
+        "numeric_exact_match": 0.0
+      }
+    },
+    {
+      "id": "q43",
+      "type": "numeric",
+      "answerable": true,
+      "question": "What is the portfolio turnover ratio reported in SBI Large & Midcap Fund's October 2026 monthly portfolio statement?",
+      "retrieval": {
+        "hit_rate": 1.0,
+        "recall": 1.0,
+        "precision": 0.2,
+        "mrr": 0.25,
+        "ndcg": 0.43067655807339306
+      },
+      "generation": {
+        "answer": "0.5872978434962003",
+        "predicted_answerable": true,
+        "citations": [
+          {
+            "fund": "SBI Large & Midcap Fund",
+            "source_file": "SBI-LARGE-MIDCAP-FUND-MONTHLY-PORTFOLIO---OCTOBER-2026.xlsx",
+            "doc_type": "portfolio",
+            "as_on_date": "2026-10-31",
+            "location": "sheet SLMF row 254"
+          }
+        ],
+        "latency_ms": 35948.7,
+        "prompt_tokens": 926,
+        "completion_tokens": 118,
+        "refusal_match": 1.0,
+        "numeric_exact_match": 1.0
+      }
+    },
+    {
+      "id": "q44",
+      "type": "numeric",
+      "answerable": true,
+      "question": "What are the market values and % to AUM of the two Treasury Bills held by SBI Large & Midcap Fund on October 31, 2026?",
+      "retrieval": {
+        "hit_rate": 0.0,
+        "recall": 0.0,
+        "precision": 0.0,
+        "mrr": 0.0,
+        "ndcg": 0.0
+      },
+      "generation": {
+        "answer": "Not found in the provided documents.",
+        "predicted_answerable": false,
+        "citations": [],
+        "latency_ms": 6531.7,
+        "prompt_tokens": 832,
+        "completion_tokens": 28,
+        "refusal_match": 0.0,
+        "numeric_exact_match": 0.0
+      }
+    },
+    {
+      "id": "q45",
+      "type": "numeric",
+      "answerable": true,
+      "question": "What is the credit rating allocation percentage for AA, Below AA, Sovereign, and AAA and Equivalent in SBI Credit Risk Fund's October 2026 factsheet?",
+      "retrieval": {
+        "hit_rate": 1.0,
+        "recall": 1.0,
+        "precision": 0.4,
+        "mrr": 0.25,
+        "ndcg": 0.43067655807339306
+      },
+      "generation": {
+        "answer": "9.24% for AA+, 5.69% for AA, 23.29% for Below AA, 11.30% for Sovereign",
+        "predicted_answerable": true,
+        "citations": [
+          {
+            "fund": "SBI Credit Risk Fund",
+            "source_file": "SBI-Credit-Risk-Fund-Factsheet-October-2026.pdf",
+            "doc_type": "factsheet",
+            "as_on_date": "2026-10-30",
+            "location": "page 1"
+          }
+        ],
+        "latency_ms": 26457.0,
+        "prompt_tokens": 1800,
+        "completion_tokens": 127,
+        "refusal_match": 1.0,
+        "numeric_exact_match": 0.75
+      }
+    },
+    {
+      "id": "q46",
+      "type": "hallucination",
+      "answerable": false,
+      "question": "What was the NAV of SBI Small Cap Fund Direct Plan Growth on October 31, 2026?",
+      "retrieval": null,
+      "generation": {
+        "answer": "Not found in the provided documents.",
+        "predicted_answerable": false,
+        "citations": [],
+        "latency_ms": 7067.5,
+        "prompt_tokens": 1092,
+        "completion_tokens": 28,
+        "refusal_match": 1.0,
+        "numeric_exact_match": null
+      }
+    },
+    {
+      "id": "q47",
+      "type": "hallucination",
+      "answerable": false,
+      "question": "What dividend per unit was declared by SBI Credit Risk Fund in November 2026?",
+      "retrieval": null,
+      "generation": {
+        "answer": "Not found in the provided documents.",
+        "predicted_answerable": false,
+        "citations": [],
+        "latency_ms": 6458.6,
+        "prompt_tokens": 801,
+        "completion_tokens": 28,
+        "refusal_match": 1.0,
+        "numeric_exact_match": null
+      }
+    },
+    {
+      "id": "q48",
+      "type": "hallucination",
+      "answerable": false,
+      "question": "How many shares of Reliance Industries Ltd. did SBI Large & Midcap Fund hold as on October 31, 2026?",
+      "retrieval": null,
+      "generation": {
+        "answer": "Not found in the provided documents.",
+        "predicted_answerable": false,
+        "citations": [],
+        "latency_ms": 11104.9,
+        "prompt_tokens": 1376,
+        "completion_tokens": 28,
+        "refusal_match": 1.0,
+        "numeric_exact_match": null
+      }
+    },
+    {
+      "id": "q49",
+      "type": "hallucination",
+      "answerable": false,
+      "question": "What is the expected 2027 target return percentage announced by SBI Mutual Fund for SBI Large & Midcap Fund?",
+      "retrieval": null,
+      "generation": {
+        "answer": "Not found in the provided documents.",
+        "predicted_answerable": false,
+        "citations": [],
+        "latency_ms": 10645.1,
+        "prompt_tokens": 1141,
+        "completion_tokens": 28,
+        "refusal_match": 1.0,
+        "numeric_exact_match": null
+      }
+    },
+    {
+      "id": "q50",
+      "type": "hallucination",
+      "answerable": false,
+      "question": "What is the CEO salary of SBI Funds Management Limited for FY 2026-27?",
+      "retrieval": null,
+      "generation": {
+        "answer": "Not found in the provided documents.",
+        "predicted_answerable": false,
+        "citations": [],
+        "latency_ms": 10556.8,
+        "prompt_tokens": 1112,
+        "completion_tokens": 28,
+        "refusal_match": 1.0,
+        "numeric_exact_match": null
+      }
+    }
+  ]
+}
