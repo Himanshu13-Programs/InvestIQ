@@ -1,0 +1,1743 @@
+{
+  "summary": {
+    "mode": "hybrid_rerank",
+    "collection": "mf_hybrid",
+    "prefetch_limit": 20,
+    "candidate_k": 20,
+    "rerank_model": "Xenova/ms-marco-MiniLM-L-6-v2",
+    "generator_model": "llama3.1:8b",
+    "top_k": 5,
+    "total_questions": 50,
+    "retrieval_overall": {
+      "count": 45,
+      "hit_rate": 0.5778,
+      "recall": 0.4778,
+      "precision": 0.1556,
+      "mrr": 0.3874,
+      "ndcg": 0.3719
+    },
+    "retrieval_by_type": {
+      "factual": {
+        "count": 15,
+        "hit_rate": 0.6667,
+        "recall": 0.5333,
+        "precision": 0.2133,
+        "mrr": 0.6,
+        "ndcg": 0.528
+      },
+      "reasoning": {
+        "count": 15,
+        "hit_rate": 0.8,
+        "recall": 0.6667,
+        "precision": 0.2,
+        "mrr": 0.4522,
+        "ndcg": 0.4508
+      },
+      "multi-hop": {
+        "count": 5,
+        "hit_rate": 0.4,
+        "recall": 0.3,
+        "precision": 0.08,
+        "mrr": 0.09,
+        "ndcg": 0.1336
+      },
+      "numeric": {
+        "count": 10,
+        "hit_rate": 0.2,
+        "recall": 0.2,
+        "precision": 0.04,
+        "mrr": 0.12,
+        "ndcg": 0.1387
+      }
+    },
+    "generation_deterministic": {
+      "refusal_accuracy": 0.48,
+      "hallucination_refusal_accuracy": 1.0,
+      "numeric_exact_match": 0.15,
+      "avg_latency_ms": 21566.7,
+      "avg_prompt_tokens": 1669.4,
+      "avg_completion_tokens": 72.8
+    },
+    "generation_ragas": {
+      "judge_model": "openai/gpt-oss-120b",
+      "summary": {
+        "faithfulness": 1.0,
+        "answer_relevancy": 0.6487,
+        "answer_correctness": 0.9467
+      },
+      "scores": [
+        {
+          "id": "q01",
+          "faithfulness": 1.0,
+          "answer_relevancy": 0.6992818949070004,
+          "answer_correctness": 0.9673040714796547
+        },
+        {
+          "id": "q02",
+          "faithfulness": 1.0,
+          "answer_relevancy": 0.5981552641962331,
+          "answer_correctness": 0.9261800522959804
+        },
+        {
+          "id": "q03",
+          "faithfulness": null,
+          "answer_relevancy": null,
+          "answer_correctness": null,
+          "error": "Error code: 429 - Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m6958v4me7xsxkamwwnfdfhs` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 199800, Requested 973. Please try again in 5m33.936s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing"
+        },
+        {
+          "id": "q04",
+          "faithfulness": null,
+          "answer_relevancy": null,
+          "answer_correctness": null,
+          "error": "Error code: 429 - Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m6958v4me7xsxkamwwnfdfhs` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 199767, Requested 940. Please try again in 5m5.424s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing"
+        },
+        {
+          "id": "q05",
+          "faithfulness": null,
+          "answer_relevancy": null,
+          "answer_correctness": null,
+          "error": "Error code: 429 - Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m6958v4me7xsxkamwwnfdfhs` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 199734, Requested 908. Please try again in 4m37.344s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing"
+        },
+        {
+          "id": "q06",
+          "faithfulness": null,
+          "answer_relevancy": null,
+          "answer_correctness": null,
+          "error": "Error code: 429 - Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m6958v4me7xsxkamwwnfdfhs` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 199701, Requested 940. Please try again in 4m36.912s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing"
+        },
+        {
+          "id": "q07",
+          "faithfulness": null,
+          "answer_relevancy": null,
+          "answer_correctness": null,
+          "error": "Error code: 429 - Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m6958v4me7xsxkamwwnfdfhs` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 199669, Requested 962. Please try again in 4m32.591999999s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing"
+        },
+        {
+          "id": "q08",
+          "faithfulness": null,
+          "answer_relevancy": null,
+          "answer_correctness": null,
+          "error": "Error code: 429 - Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m6958v4me7xsxkamwwnfdfhs` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 199635, Requested 986. Please try again in 4m28.272s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing"
+        },
+        {
+          "id": "q09",
+          "faithfulness": null,
+          "answer_relevancy": null,
+          "answer_correctness": null,
+          "error": "Error code: 429 - Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m6958v4me7xsxkamwwnfdfhs` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 199603, Requested 956. Please try again in 4m1.488s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing"
+        },
+        {
+          "id": "q10",
+          "faithfulness": null,
+          "answer_relevancy": null,
+          "answer_correctness": null,
+          "error": "Error code: 429 - Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m6958v4me7xsxkamwwnfdfhs` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 199570, Requested 1006. Please try again in 4m8.832s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing"
+        },
+        {
+          "id": "q11",
+          "faithfulness": null,
+          "answer_relevancy": null,
+          "answer_correctness": null,
+          "error": "Error code: 429 - Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m6958v4me7xsxkamwwnfdfhs` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 199537, Requested 980. Please try again in 3m43.344s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing"
+        },
+        {
+          "id": "q12",
+          "faithfulness": null,
+          "answer_relevancy": null,
+          "answer_correctness": null,
+          "error": "Error code: 429 - Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m6958v4me7xsxkamwwnfdfhs` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 199504, Requested 974. Please try again in 3m26.496s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing"
+        },
+        {
+          "id": "q13",
+          "faithfulness": null,
+          "answer_relevancy": null,
+          "answer_correctness": null,
+          "error": "Error code: 429 - Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m6958v4me7xsxkamwwnfdfhs` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 199471, Requested 976. Please try again in 3m13.104s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing"
+        },
+        {
+          "id": "q14",
+          "faithfulness": null,
+          "answer_relevancy": null,
+          "answer_correctness": null,
+          "error": "Error code: 429 - Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m6958v4me7xsxkamwwnfdfhs` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 199439, Requested 972. Please try again in 2m57.552s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing"
+        },
+        {
+          "id": "q15",
+          "faithfulness": null,
+          "answer_relevancy": null,
+          "answer_correctness": null,
+          "error": "Error code: 429 - Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m6958v4me7xsxkamwwnfdfhs` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 199406, Requested 957. Please try again in 2m36.816s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing"
+        },
+        {
+          "id": "q16",
+          "faithfulness": null,
+          "answer_relevancy": null,
+          "answer_correctness": null,
+          "error": "Error code: 429 - Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m6958v4me7xsxkamwwnfdfhs` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 199373, Requested 931. Please try again in 2m11.328s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing"
+        },
+        {
+          "id": "q17",
+          "faithfulness": null,
+          "answer_relevancy": null,
+          "answer_correctness": null,
+          "error": "Error code: 429 - Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m6958v4me7xsxkamwwnfdfhs` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 199340, Requested 974. Please try again in 2m15.648s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing"
+        },
+        {
+          "id": "q18",
+          "faithfulness": null,
+          "answer_relevancy": null,
+          "answer_correctness": null,
+          "error": "Error code: 429 - Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m6958v4me7xsxkamwwnfdfhs` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 199307, Requested 929. Please try again in 1m41.952s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing"
+        },
+        {
+          "id": "q19",
+          "faithfulness": null,
+          "answer_relevancy": null,
+          "answer_correctness": null,
+          "error": "Error code: 429 - Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m6958v4me7xsxkamwwnfdfhs` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 199275, Requested 930. Please try again in 1m28.56s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing"
+        },
+        {
+          "id": "q20",
+          "faithfulness": null,
+          "answer_relevancy": null,
+          "answer_correctness": null,
+          "error": "Error code: 429 - Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m6958v4me7xsxkamwwnfdfhs` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 199242, Requested 979. Please try again in 1m35.472s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing"
+        },
+        {
+          "id": "q21",
+          "faithfulness": null,
+          "answer_relevancy": null,
+          "answer_correctness": null,
+          "error": "Error code: 429 - Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m6958v4me7xsxkamwwnfdfhs` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 199721, Requested 2833. Please try again in 18m23.328s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing"
+        },
+        {
+          "id": "q22",
+          "faithfulness": null,
+          "answer_relevancy": null,
+          "answer_correctness": null,
+          "error": "Error code: 429 - Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m6958v4me7xsxkamwwnfdfhs` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 199688, Requested 827. Please try again in 3m42.48s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing"
+        },
+        {
+          "id": "q23",
+          "faithfulness": null,
+          "answer_relevancy": null,
+          "answer_correctness": null,
+          "error": "Error code: 429 - Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m6958v4me7xsxkamwwnfdfhs` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 199656, Requested 753. Please try again in 2m56.688s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing"
+        },
+        {
+          "id": "q24",
+          "faithfulness": null,
+          "answer_relevancy": null,
+          "answer_correctness": null,
+          "error": "Error code: 429 - Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m6958v4me7xsxkamwwnfdfhs` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 199623, Requested 993. Please try again in 4m26.111999999s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing"
+        },
+        {
+          "id": "q25",
+          "faithfulness": null,
+          "answer_relevancy": null,
+          "answer_correctness": null,
+          "error": "Error code: 429 - Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m6958v4me7xsxkamwwnfdfhs` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 199590, Requested 1019. Please try again in 4m23.088s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing"
+        },
+        {
+          "id": "q26",
+          "faithfulness": null,
+          "answer_relevancy": null,
+          "answer_correctness": null,
+          "error": "Error code: 429 - Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m6958v4me7xsxkamwwnfdfhs` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 199557, Requested 765. Please try again in 2m19.104s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing"
+        },
+        {
+          "id": "q27",
+          "faithfulness": null,
+          "answer_relevancy": null,
+          "answer_correctness": null,
+          "error": "Error code: 429 - Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m6958v4me7xsxkamwwnfdfhs` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 199524, Requested 759. Please try again in 2m2.256s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing"
+        },
+        {
+          "id": "q28",
+          "faithfulness": null,
+          "answer_relevancy": null,
+          "answer_correctness": null,
+          "error": "Error code: 429 - Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m6958v4me7xsxkamwwnfdfhs` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 199491, Requested 1065. Please try again in 4m0.191999999s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing"
+        },
+        {
+          "id": "q29",
+          "faithfulness": null,
+          "answer_relevancy": null,
+          "answer_correctness": null,
+          "error": "Error code: 429 - Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m6958v4me7xsxkamwwnfdfhs` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 199459, Requested 1069. Please try again in 3m48.096s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing"
+        },
+        {
+          "id": "q30",
+          "faithfulness": null,
+          "answer_relevancy": null,
+          "answer_correctness": null,
+          "error": "Error code: 429 - Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m6958v4me7xsxkamwwnfdfhs` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 199426, Requested 1058. Please try again in 3m29.088s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing"
+        },
+        {
+          "id": "q31",
+          "faithfulness": null,
+          "answer_relevancy": null,
+          "answer_correctness": null,
+          "error": "Error code: 429 - Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m6958v4me7xsxkamwwnfdfhs` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 199393, Requested 760. Please try again in 1m6.095999999s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing"
+        },
+        {
+          "id": "q32",
+          "faithfulness": null,
+          "answer_relevancy": null,
+          "answer_correctness": null,
+          "error": "Error code: 429 - Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m6958v4me7xsxkamwwnfdfhs` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 199360, Requested 1057. Please try again in 3m0.144s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing"
+        },
+        {
+          "id": "q33",
+          "faithfulness": null,
+          "answer_relevancy": null,
+          "answer_correctness": null,
+          "error": "Error code: 429 - Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m6958v4me7xsxkamwwnfdfhs` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 199970, Requested 811. Please try again in 5m37.392s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing"
+        },
+        {
+          "id": "q34",
+          "faithfulness": null,
+          "answer_relevancy": null,
+          "answer_correctness": null,
+          "error": "Error code: 429 - Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m6958v4me7xsxkamwwnfdfhs` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 199937, Requested 1052. Please try again in 7m7.248s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing"
+        },
+        {
+          "id": "q35",
+          "faithfulness": null,
+          "answer_relevancy": null,
+          "answer_correctness": null,
+          "error": "Error code: 429 - Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m6958v4me7xsxkamwwnfdfhs` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 199905, Requested 805. Please try again in 5m6.72s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing"
+        },
+        {
+          "id": "q36",
+          "faithfulness": null,
+          "answer_relevancy": null,
+          "answer_correctness": null,
+          "error": "Error code: 429 - Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m6958v4me7xsxkamwwnfdfhs` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 199872, Requested 1074. Please try again in 6m48.671999999s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing"
+        },
+        {
+          "id": "q37",
+          "faithfulness": null,
+          "answer_relevancy": null,
+          "answer_correctness": null,
+          "error": "Error code: 429 - Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m6958v4me7xsxkamwwnfdfhs` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 199839, Requested 820. Please try again in 4m44.688s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing"
+        },
+        {
+          "id": "q38",
+          "faithfulness": null,
+          "answer_relevancy": null,
+          "answer_correctness": null,
+          "error": "Error code: 429 - Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m6958v4me7xsxkamwwnfdfhs` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 199806, Requested 1083. Please try again in 6m24.048s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing"
+        },
+        {
+          "id": "q39",
+          "faithfulness": null,
+          "answer_relevancy": null,
+          "answer_correctness": null,
+          "error": "Error code: 429 - Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m6958v4me7xsxkamwwnfdfhs` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 199774, Requested 1057. Please try again in 5m58.991999999s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing"
+        },
+        {
+          "id": "q40",
+          "faithfulness": null,
+          "answer_relevancy": null,
+          "answer_correctness": null,
+          "error": "Error code: 429 - Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m6958v4me7xsxkamwwnfdfhs` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 199741, Requested 818. Please try again in 4m1.488s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing"
+        },
+        {
+          "id": "q41",
+          "faithfulness": null,
+          "answer_relevancy": null,
+          "answer_correctness": null,
+          "error": "Error code: 429 - Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m6958v4me7xsxkamwwnfdfhs` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 199708, Requested 1090. Please try again in 5m44.736s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing"
+        },
+        {
+          "id": "q42",
+          "faithfulness": null,
+          "answer_relevancy": null,
+          "answer_correctness": null,
+          "error": "Error code: 429 - Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m6958v4me7xsxkamwwnfdfhs` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 199675, Requested 1065. Please try again in 5m19.68s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing"
+        },
+        {
+          "id": "q43",
+          "faithfulness": null,
+          "answer_relevancy": null,
+          "answer_correctness": null,
+          "error": "Error code: 429 - Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m6958v4me7xsxkamwwnfdfhs` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 199642, Requested 1071. Please try again in 5m8.016s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing"
+        },
+        {
+          "id": "q44",
+          "faithfulness": null,
+          "answer_relevancy": null,
+          "answer_correctness": null,
+          "error": "Error code: 429 - Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m6958v4me7xsxkamwwnfdfhs` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 199609, Requested 1082. Please try again in 4m58.512s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing"
+        },
+        {
+          "id": "q45",
+          "faithfulness": null,
+          "answer_relevancy": null,
+          "answer_correctness": null,
+          "error": "Error code: 429 - Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m6958v4me7xsxkamwwnfdfhs` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 199576, Requested 822. Please try again in 2m51.936s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing"
+        }
+      ]
+    }
+  },
+  "results": [
+    {
+      "id": "q01",
+      "type": "factual",
+      "answerable": true,
+      "question": "What was SBI Large & Midcap Fund previously known as?",
+      "retrieval": {
+        "hit_rate": 1.0,
+        "recall": 1.0,
+        "precision": 0.2,
+        "mrr": 1.0,
+        "ndcg": 1.0
+      },
+      "generation": {
+        "answer": "SBI Magnum Multiplier Fund",
+        "predicted_answerable": true,
+        "citations": [
+          {
+            "fund": "",
+            "source_file": "sid---sbi-large-midcap-fund.pdf",
+            "doc_type": "SID",
+            "as_on_date": "2025-10-31",
+            "location": "page 3"
+          }
+        ],
+        "latency_ms": 45547.7,
+        "prompt_tokens": 1039,
+        "completion_tokens": 83,
+        "refusal_match": 1.0,
+        "numeric_exact_match": null
+      }
+    },
+    {
+      "id": "q02",
+      "type": "factual",
+      "answerable": true,
+      "question": "What is the benchmark index of SBI Large & Midcap Fund?",
+      "retrieval": {
+        "hit_rate": 1.0,
+        "recall": 0.5,
+        "precision": 0.2,
+        "mrr": 1.0,
+        "ndcg": 0.6131471927654584
+      },
+      "generation": {
+        "answer": "Nifty Large Midcap 250 TRI",
+        "predicted_answerable": true,
+        "citations": [
+          {
+            "fund": "SBI Large & Midcap Fund",
+            "source_file": "sid---sbi-large-midcap-fund.pdf",
+            "doc_type": "SID",
+            "as_on_date": "2025-10-31",
+            "location": "page 3"
+          },
+          {
+            "fund": "SBI Large & Midcap Fund",
+            "source_file": "sid---sbi-large-midcap-fund.pdf",
+            "doc_type": "SID",
+            "as_on_date": "2025-10-31",
+            "location": "page 13"
+          }
+        ],
+        "latency_ms": 28869.9,
+        "prompt_tokens": 1648,
+        "completion_tokens": 164,
+        "refusal_match": 1.0,
+        "numeric_exact_match": null
+      }
+    },
+    {
+      "id": "q03",
+      "type": "factual",
+      "answerable": true,
+      "question": "Who is the Investor Relations / Customer Relations Officer of SBI Funds Management Ltd. listed in the SIDs?",
+      "retrieval": {
+        "hit_rate": 1.0,
+        "recall": 1.0,
+        "precision": 0.6,
+        "mrr": 1.0,
+        "ndcg": 1.0
+      },
+      "generation": {
+        "answer": "Mr. C A Santosh",
+        "predicted_answerable": true,
+        "citations": [
+          {
+            "fund": "",
+            "source_file": "sid---sbi-credit-risk-fund.pdf",
+            "doc_type": "SID",
+            "as_on_date": "2026-11-30",
+            "location": "page 7"
+          },
+          {
+            "fund": "",
+            "source_file": "sid---sbi-large-midcap-fund.pdf",
+            "doc_type": "SID",
+            "as_on_date": "2025-10-31",
+            "location": "page 5"
+          }
+        ],
+        "latency_ms": 22153.0,
+        "prompt_tokens": 1278,
+        "completion_tokens": 121,
+        "refusal_match": 1.0,
+        "numeric_exact_match": null
+      }
+    },
+    {
+      "id": "q04",
+      "type": "factual",
+      "answerable": true,
+      "question": "Who manages SBI Large & Midcap Fund and what are his educational qualifications?",
+      "retrieval": {
+        "hit_rate": 1.0,
+        "recall": 1.0,
+        "precision": 0.4,
+        "mrr": 1.0,
+        "ndcg": 1.0
+      },
+      "generation": {
+        "answer": "Mr. Saurabh Pant manages SBI Large & Midcap Fund. His educational qualifications are B.Com, MBE, C.F.A(USA) Level III candidate.",
+        "predicted_answerable": true,
+        "citations": [
+          {
+            "fund": "SBI Large & Midcap Fund",
+            "source_file": "sid---sbi-large-midcap-fund.pdf",
+            "doc_type": "SID",
+            "as_on_date": "2025-10-31",
+            "location": "page 12"
+          },
+          {
+            "fund": "SBI Large & Midcap Fund",
+            "source_file": "sid---sbi-large-midcap-fund.pdf",
+            "doc_type": "SID",
+            "as_on_date": "2025-10-31",
+            "location": "page 14"
+          }
+        ],
+        "latency_ms": 40314.4,
+        "prompt_tokens": 1775,
+        "completion_tokens": 190,
+        "refusal_match": 1.0,
+        "numeric_exact_match": null
+      }
+    },
+    {
+      "id": "q05",
+      "type": "factual",
+      "answerable": true,
+      "question": "Does SBI Large & Midcap Fund undertake segregated portfolio or swing pricing?",
+      "retrieval": {
+        "hit_rate": 1.0,
+        "recall": 1.0,
+        "precision": 0.2,
+        "mrr": 1.0,
+        "ndcg": 1.0
+      },
+      "generation": {
+        "answer": "No",
+        "predicted_answerable": true,
+        "citations": [
+          {
+            "fund": "",
+            "source_file": "sid---sbi-large-midcap-fund.pdf",
+            "doc_type": "SID",
+            "as_on_date": "2025-10-31",
+            "location": "page 5"
+          }
+        ],
+        "latency_ms": 27523.8,
+        "prompt_tokens": 1774,
+        "completion_tokens": 78,
+        "refusal_match": 1.0,
+        "numeric_exact_match": null
+      }
+    },
+    {
+      "id": "q06",
+      "type": "factual",
+      "answerable": true,
+      "question": "What is the exit load structure for SBI Large & Midcap Fund?",
+      "retrieval": {
+        "hit_rate": 1.0,
+        "recall": 1.0,
+        "precision": 0.4,
+        "mrr": 0.5,
+        "ndcg": 0.6934264036172708
+      },
+      "generation": {
+        "answer": "For exit on or before 30 days from the date of allotment - 0.10%, For exit after 30 days from the date of allotment - Nil",
+        "predicted_answerable": true,
+        "citations": [
+          {
+            "fund": "",
+            "source_file": "sid---sbi-large-midcap-fund.pdf",
+            "doc_type": "SID",
+            "as_on_date": "2025-10-31",
+            "location": "page 3"
+          },
+          {
+            "fund": "",
+            "source_file": "sid---sbi-large-midcap-fund.pdf",
+            "doc_type": "SID",
+            "as_on_date": "2025-10-31",
+            "location": "page 4"
+          }
+        ],
+        "latency_ms": 42253.6,
+        "prompt_tokens": 1753,
+        "completion_tokens": 164,
+        "refusal_match": 1.0,
+        "numeric_exact_match": null
+      }
+    },
+    {
+      "id": "q07",
+      "type": "factual",
+      "answerable": true,
+      "question": "What are the former scheme names of SBI Credit Risk Fund during its restructuring history?",
+      "retrieval": {
+        "hit_rate": 1.0,
+        "recall": 1.0,
+        "precision": 0.2,
+        "mrr": 1.0,
+        "ndcg": 1.0
+      },
+      "generation": {
+        "answer": "SBI Magnum Income Fund \u2013 Floating Rate Plan \u2013 Long Term Plan and SBI Corporate Bond Fund",
+        "predicted_answerable": true,
+        "citations": [
+          {
+            "fund": "",
+            "source_file": "sid---sbi-credit-risk-fund.pdf",
+            "doc_type": "SID",
+            "as_on_date": "2026-11-30",
+            "location": "page 3"
+          }
+        ],
+        "latency_ms": 27466.0,
+        "prompt_tokens": 1380,
+        "completion_tokens": 95,
+        "refusal_match": 1.0,
+        "numeric_exact_match": null
+      }
+    },
+    {
+      "id": "q08",
+      "type": "factual",
+      "answerable": true,
+      "question": "What is the Potential Risk Class (PRC) matrix classification of SBI Credit Risk Fund?",
+      "retrieval": {
+        "hit_rate": 1.0,
+        "recall": 0.5,
+        "precision": 0.4,
+        "mrr": 1.0,
+        "ndcg": 0.6131471927654584
+      },
+      "generation": {
+        "answer": "Credit Risk\uf0e0 Relatively Low (Class A), Moderate (Class B), Relatively High (Class C)",
+        "predicted_answerable": true,
+        "citations": [
+          {
+            "fund": "SBI Credit Risk Fund",
+            "source_file": "SBI-Credit-Risk-Fund-Factsheet-October-2026.pdf",
+            "doc_type": "factsheet",
+            "as_on_date": "2026-10-30",
+            "location": "page 2"
+          }
+        ],
+        "latency_ms": 33735.3,
+        "prompt_tokens": 1448,
+        "completion_tokens": 118,
+        "refusal_match": 1.0,
+        "numeric_exact_match": null
+      }
+    },
+    {
+      "id": "q09",
+      "type": "factual",
+      "answerable": true,
+      "question": "Who are the fund manager and co-fund manager of SBI Credit Risk Fund?",
+      "retrieval": {
+        "hit_rate": 1.0,
+        "recall": 0.5,
+        "precision": 0.4,
+        "mrr": 1.0,
+        "ndcg": 0.6131471927654584
+      },
+      "generation": {
+        "answer": "Lokesh Mallya and Prashanth Sridhar",
+        "predicted_answerable": true,
+        "citations": [
+          {
+            "fund": "",
+            "source_file": "sid---sbi-credit-risk-fund.pdf",
+            "doc_type": "SID",
+            "as_on_date": "2026-11-30",
+            "location": "page 16"
+          },
+          {
+            "fund": "",
+            "source_file": "sid---sbi-credit-risk-fund.pdf",
+            "doc_type": "SID",
+            "as_on_date": "2026-11-30",
+            "location": "page 19"
+          },
+          {
+            "fund": "",
+            "source_file": "SBI-Credit-Risk-Fund-Factsheet-October-2026.pdf",
+            "doc_type": "factsheet",
+            "as_on_date": "2026-10-30",
+            "location": "page 2"
+          }
+        ],
+        "latency_ms": 33503.8,
+        "prompt_tokens": 1647,
+        "completion_tokens": 180,
+        "refusal_match": 1.0,
+        "numeric_exact_match": null
+      }
+    },
+    {
+      "id": "q10",
+      "type": "factual",
+      "answerable": true,
+      "question": "What is the exit load structure of SBI Credit Risk Fund?",
+      "retrieval": {
+        "hit_rate": 1.0,
+        "recall": 0.5,
+        "precision": 0.2,
+        "mrr": 0.5,
+        "ndcg": 0.38685280723454163
+      },
+      "generation": {
+        "answer": "For exit within 12 months from the date of allotment: For 8% of the investment \u2013 Nil For the remaining investment - 3% For exit after 12 months but within 24 months from the date of allotment: For 8% of the investment \u2013 1% For the remaining investment - 2%",
+        "predicted_answerable": true,
+        "citations": [
+          {
+            "fund": "SBI Credit Risk Fund",
+            "source_file": "SBI-Credit-Risk-Fund-Factsheet-October-2026.pdf",
+            "doc_type": "factsheet",
+            "as_on_date": "2026-10-30",
+            "location": "page 1"
+          }
+        ],
+        "latency_ms": 44773.0,
+        "prompt_tokens": 1843,
+        "completion_tokens": 161,
+        "refusal_match": 1.0,
+        "numeric_exact_match": null
+      }
+    },
+    {
+      "id": "q11",
+      "type": "factual",
+      "answerable": true,
+      "question": "What is the ISIN and industry classification of HDFC Bank Ltd. in SBI Large & Midcap Fund's October 2026 portfolio?",
+      "retrieval": {
+        "hit_rate": 0.0,
+        "recall": 0.0,
+        "precision": 0.0,
+        "mrr": 0.0,
+        "ndcg": 0.0
+      },
+      "generation": {
+        "answer": "Not found in the provided documents.",
+        "predicted_answerable": false,
+        "citations": [],
+        "latency_ms": 9735.7,
+        "prompt_tokens": 1871,
+        "completion_tokens": 28,
+        "refusal_match": 0.0,
+        "numeric_exact_match": null
+      }
+    },
+    {
+      "id": "q12",
+      "type": "factual",
+      "answerable": true,
+      "question": "Which foreign security is held by SBI Large & Midcap Fund as on October 31, 2026?",
+      "retrieval": {
+        "hit_rate": 0.0,
+        "recall": 0.0,
+        "precision": 0.0,
+        "mrr": 0.0,
+        "ndcg": 0.0
+      },
+      "generation": {
+        "answer": "Not found in the provided documents.",
+        "predicted_answerable": false,
+        "citations": [],
+        "latency_ms": 9044.0,
+        "prompt_tokens": 1696,
+        "completion_tokens": 28,
+        "refusal_match": 0.0,
+        "numeric_exact_match": null
+      }
+    },
+    {
+      "id": "q13",
+      "type": "factual",
+      "answerable": true,
+      "question": "Which security is the largest holding in SBI Credit Risk Fund's October 2026 portfolio and what is its credit rating?",
+      "retrieval": {
+        "hit_rate": 0.0,
+        "recall": 0.0,
+        "precision": 0.0,
+        "mrr": 0.0,
+        "ndcg": 0.0
+      },
+      "generation": {
+        "answer": "Not found in the provided documents.",
+        "predicted_answerable": false,
+        "citations": [],
+        "latency_ms": 13844.7,
+        "prompt_tokens": 1929,
+        "completion_tokens": 28,
+        "refusal_match": 0.0,
+        "numeric_exact_match": null
+      }
+    },
+    {
+      "id": "q14",
+      "type": "factual",
+      "answerable": true,
+      "question": "Which security had a credit rating upgrade in SBI Credit Risk Fund's October 2026 factsheet?",
+      "retrieval": {
+        "hit_rate": 0.0,
+        "recall": 0.0,
+        "precision": 0.0,
+        "mrr": 0.0,
+        "ndcg": 0.0
+      },
+      "generation": {
+        "answer": "Not found in the provided documents.",
+        "predicted_answerable": false,
+        "citations": [],
+        "latency_ms": 14100.0,
+        "prompt_tokens": 1604,
+        "completion_tokens": 28,
+        "refusal_match": 0.0,
+        "numeric_exact_match": null
+      }
+    },
+    {
+      "id": "q15",
+      "type": "factual",
+      "answerable": true,
+      "question": "What securities were newly added to SBI Large & Midcap Fund in October 2026 according to the factsheet?",
+      "retrieval": {
+        "hit_rate": 0.0,
+        "recall": 0.0,
+        "precision": 0.0,
+        "mrr": 0.0,
+        "ndcg": 0.0
+      },
+      "generation": {
+        "answer": "Not found in the provided documents.",
+        "predicted_answerable": false,
+        "citations": [],
+        "latency_ms": 15829.5,
+        "prompt_tokens": 1968,
+        "completion_tokens": 28,
+        "refusal_match": 0.0,
+        "numeric_exact_match": null
+      }
+    },
+    {
+      "id": "q16",
+      "type": "reasoning",
+      "answerable": true,
+      "question": "If an investor submits an application in SBI Large & Midcap Fund without specifying Growth or IDCW, or without specifying an IDCW sub-option, what defaults apply?",
+      "retrieval": {
+        "hit_rate": 0.0,
+        "recall": 0.0,
+        "precision": 0.0,
+        "mrr": 0.0,
+        "ndcg": 0.0
+      },
+      "generation": {
+        "answer": "Not found in the provided documents.",
+        "predicted_answerable": false,
+        "citations": [],
+        "latency_ms": 17708.3,
+        "prompt_tokens": 1751,
+        "completion_tokens": 28,
+        "refusal_match": 0.0,
+        "numeric_exact_match": null
+      }
+    },
+    {
+      "id": "q17",
+      "type": "reasoning",
+      "answerable": true,
+      "question": "How does the default IDCW sub-option differ between SBI Large & Midcap Fund and SBI Credit Risk Fund?",
+      "retrieval": {
+        "hit_rate": 1.0,
+        "recall": 0.5,
+        "precision": 0.2,
+        "mrr": 0.5,
+        "ndcg": 0.38685280723454163
+      },
+      "generation": {
+        "answer": "Not found in the provided documents.",
+        "predicted_answerable": false,
+        "citations": [],
+        "latency_ms": 10843.6,
+        "prompt_tokens": 1838,
+        "completion_tokens": 28,
+        "refusal_match": 0.0,
+        "numeric_exact_match": null
+      }
+    },
+    {
+      "id": "q18",
+      "type": "reasoning",
+      "answerable": true,
+      "question": "If an investor switches from Regular Plan to Direct Plan within SBI Large & Midcap Fund within 15 days of allotment, will exit load be charged?",
+      "retrieval": {
+        "hit_rate": 1.0,
+        "recall": 1.0,
+        "precision": 0.2,
+        "mrr": 0.3333333333333333,
+        "ndcg": 0.5
+      },
+      "generation": {
+        "answer": "Not found in the provided documents.",
+        "predicted_answerable": false,
+        "citations": [],
+        "latency_ms": 8609.2,
+        "prompt_tokens": 1486,
+        "completion_tokens": 28,
+        "refusal_match": 0.0,
+        "numeric_exact_match": null
+      }
+    },
+    {
+      "id": "q19",
+      "type": "reasoning",
+      "answerable": true,
+      "question": "If an investor redeems Rs. 1,00,000 from SBI Credit Risk Fund 18 months after allotment, how is the exit load applied?",
+      "retrieval": {
+        "hit_rate": 0.0,
+        "recall": 0.0,
+        "precision": 0.0,
+        "mrr": 0.0,
+        "ndcg": 0.0
+      },
+      "generation": {
+        "answer": "Not found in the provided documents.",
+        "predicted_answerable": false,
+        "citations": [],
+        "latency_ms": 13996.8,
+        "prompt_tokens": 1868,
+        "completion_tokens": 28,
+        "refusal_match": 0.0,
+        "numeric_exact_match": null
+      }
+    },
+    {
+      "id": "q20",
+      "type": "reasoning",
+      "answerable": true,
+      "question": "Is SBI Large & Midcap Fund's October 2026 large-cap and mid-cap allocation compliant with its SID indicative asset allocation limits?",
+      "retrieval": {
+        "hit_rate": 1.0,
+        "recall": 0.5,
+        "precision": 0.2,
+        "mrr": 0.2,
+        "ndcg": 0.23719771276929622
+      },
+      "generation": {
+        "answer": "Not found in the provided documents.",
+        "predicted_answerable": false,
+        "citations": [],
+        "latency_ms": 16603.2,
+        "prompt_tokens": 1740,
+        "completion_tokens": 28,
+        "refusal_match": 0.0,
+        "numeric_exact_match": null
+      }
+    },
+    {
+      "id": "q21",
+      "type": "reasoning",
+      "answerable": true,
+      "question": "Why are SBI Credit Risk Fund and SBI Large & Midcap Fund treated differently regarding segregated portfolio and swing pricing disclosures?",
+      "retrieval": {
+        "hit_rate": 1.0,
+        "recall": 0.5,
+        "precision": 0.2,
+        "mrr": 1.0,
+        "ndcg": 0.6131471927654584
+      },
+      "generation": {
+        "answer": "Not found in the provided documents.",
+        "predicted_answerable": false,
+        "citations": [],
+        "latency_ms": 14663.2,
+        "prompt_tokens": 1656,
+        "completion_tokens": 28,
+        "refusal_match": 0.0,
+        "numeric_exact_match": null
+      }
+    },
+    {
+      "id": "q22",
+      "type": "reasoning",
+      "answerable": true,
+      "question": "In SBI Credit Risk Fund, if a passive breach of asset allocation occurs, what is the timeline to rebalance and when can it be extended?",
+      "retrieval": {
+        "hit_rate": 1.0,
+        "recall": 1.0,
+        "precision": 0.2,
+        "mrr": 0.3333333333333333,
+        "ndcg": 0.5
+      },
+      "generation": {
+        "answer": "In case the fund manager for any reason is not able to rebalance the asset allocation due to passive breaches within 30 business days from the date of deviation, justification in writing, including details of efforts taken to rebalance the portfolio shall be placed before Investment Committee. The Investment Committee, if so desires, can extend the timelines up to sixty (60) business days from the date of completion of mandated rebalancing period.",
+        "predicted_answerable": true,
+        "citations": [
+          {
+            "fund": "",
+            "source_file": "sid---sbi-credit-risk-fund.pdf",
+            "doc_type": "SID",
+            "as_on_date": "2026-11-30",
+            "location": "page 13"
+          }
+        ],
+        "latency_ms": 39049.4,
+        "prompt_tokens": 1505,
+        "completion_tokens": 160,
+        "refusal_match": 1.0,
+        "numeric_exact_match": null
+      }
+    },
+    {
+      "id": "q23",
+      "type": "reasoning",
+      "answerable": true,
+      "question": "What happens if SBI Credit Risk Fund's AUM decreases after making a contribution to Corporate Debt Market Development Fund (CDMDF) units?",
+      "retrieval": {
+        "hit_rate": 1.0,
+        "recall": 1.0,
+        "precision": 0.2,
+        "mrr": 0.5,
+        "ndcg": 0.6309297535714575
+      },
+      "generation": {
+        "answer": "There shall be no return or redemption from CDMDF.",
+        "predicted_answerable": true,
+        "citations": [
+          {
+            "fund": "SBI Credit Risk Fund",
+            "source_file": "sid---sbi-credit-risk-fund.pdf",
+            "doc_type": "SID",
+            "as_on_date": "2026-11-30",
+            "location": "page 32"
+          },
+          {
+            "fund": "SBI Credit Risk Fund",
+            "source_file": "sid---sbi-credit-risk-fund.pdf",
+            "doc_type": "SID",
+            "as_on_date": "2026-11-30",
+            "location": "page 11"
+          },
+          {
+            "fund": "SBI Credit Risk Fund",
+            "source_file": "sid---sbi-credit-risk-fund.pdf",
+            "doc_type": "SID",
+            "as_on_date": "2026-11-30",
+            "location": "page 13"
+          }
+        ],
+        "latency_ms": 44817.1,
+        "prompt_tokens": 1745,
+        "completion_tokens": 224,
+        "refusal_match": 1.0,
+        "numeric_exact_match": null
+      }
+    },
+    {
+      "id": "q24",
+      "type": "reasoning",
+      "answerable": true,
+      "question": "Why does SBI Large & Midcap Fund have a 10:00 a.m. next-business-day NAV disclosure time mentioned alongside 11:00 p.m. same-day?",
+      "retrieval": {
+        "hit_rate": 1.0,
+        "recall": 1.0,
+        "precision": 0.4,
+        "mrr": 1.0,
+        "ndcg": 0.8503449055347546
+      },
+      "generation": {
+        "answer": "In case the scheme invests in foreign securities.",
+        "predicted_answerable": true,
+        "citations": [
+          {
+            "fund": "SBI Large & Midcap Fund",
+            "source_file": "sid---sbi-large-midcap-fund.pdf",
+            "doc_type": "SID",
+            "as_on_date": "2025-10-31",
+            "location": "page 3"
+          }
+        ],
+        "latency_ms": 26456.3,
+        "prompt_tokens": 1574,
+        "completion_tokens": 99,
+        "refusal_match": 1.0,
+        "numeric_exact_match": null
+      }
+    },
+    {
+      "id": "q25",
+      "type": "reasoning",
+      "answerable": true,
+      "question": "Can SBI Credit Risk Fund invest in AA+ rated corporate bonds as its predominant holdings?",
+      "retrieval": {
+        "hit_rate": 1.0,
+        "recall": 1.0,
+        "precision": 0.6,
+        "mrr": 1.0,
+        "ndcg": 1.0
+      },
+      "generation": {
+        "answer": "No",
+        "predicted_answerable": true,
+        "citations": [
+          {
+            "fund": "",
+            "source_file": "sid---sbi-credit-risk-fund.pdf",
+            "doc_type": "SID",
+            "as_on_date": "2026-11-30",
+            "location": "page 17"
+          },
+          {
+            "fund": "",
+            "source_file": "SBI-Credit-Risk-Fund-Factsheet-October-2026.pdf",
+            "doc_type": "factsheet",
+            "as_on_date": "2026-10-30",
+            "location": "page 1"
+          }
+        ],
+        "latency_ms": 39402.7,
+        "prompt_tokens": 1680,
+        "completion_tokens": 137,
+        "refusal_match": 1.0,
+        "numeric_exact_match": null
+      }
+    },
+    {
+      "id": "q26",
+      "type": "reasoning",
+      "answerable": true,
+      "question": "Based on the October 2026 factsheet, did SBI Large & Midcap Fund outperform its benchmark NIFTY Large MidCap 250 TRI over 1, 3, and 5 years under the Direct Plan?",
+      "retrieval": {
+        "hit_rate": 1.0,
+        "recall": 1.0,
+        "precision": 0.2,
+        "mrr": 0.25,
+        "ndcg": 0.43067655807339306
+      },
+      "generation": {
+        "answer": "Not found in the provided documents.",
+        "predicted_answerable": false,
+        "citations": [],
+        "latency_ms": 9964.8,
+        "prompt_tokens": 1871,
+        "completion_tokens": 28,
+        "refusal_match": 0.0,
+        "numeric_exact_match": null
+      }
+    },
+    {
+      "id": "q27",
+      "type": "reasoning",
+      "answerable": true,
+      "question": "Why are unlisted equity holdings like Manpasand Beverages Ltd. shown with 0 market value and '#' in the % to AUM column of SBI Large & Midcap Fund's portfolio?",
+      "retrieval": {
+        "hit_rate": 1.0,
+        "recall": 0.5,
+        "precision": 0.2,
+        "mrr": 1.0,
+        "ndcg": 0.6131471927654584
+      },
+      "generation": {
+        "answer": "Not found in the provided documents.",
+        "predicted_answerable": false,
+        "citations": [],
+        "latency_ms": 8723.6,
+        "prompt_tokens": 1482,
+        "completion_tokens": 28,
+        "refusal_match": 0.0,
+        "numeric_exact_match": null
+      }
+    },
+    {
+      "id": "q28",
+      "type": "reasoning",
+      "answerable": true,
+      "question": "How is the Total Expense Ratio (TER) different from the Base Expense Ratio (BER) as explained in the factsheets?",
+      "retrieval": {
+        "hit_rate": 1.0,
+        "recall": 1.0,
+        "precision": 0.2,
+        "mrr": 0.3333333333333333,
+        "ndcg": 0.5
+      },
+      "generation": {
+        "answer": "The Total Expense Ratio (TER) includes Base Expense Ratio (BER), Brokerage Cost, Transaction Cost, and Statutory levies (including GST), whereas the Base Expense Ratio (BER) excludes Statutory levies and Transaction Cost.",
+        "predicted_answerable": true,
+        "citations": [
+          {
+            "fund": "HDFC Mutual Fund",
+            "source_file": "HDFC MF Factsheet - 31st Oct 2026.pdf",
+            "doc_type": "factsheet",
+            "as_on_date": "2026-10-31",
+            "location": "page 58"
+          },
+          {
+            "fund": "SBI Credit Risk Fund",
+            "source_file": "sid---sbi-credit-risk-fund.pdf",
+            "doc_type": "SID",
+            "as_on_date": "2026-11-30",
+            "location": "page 22"
+          }
+        ],
+        "latency_ms": 52683.7,
+        "prompt_tokens": 1452,
+        "completion_tokens": 202,
+        "refusal_match": 1.0,
+        "numeric_exact_match": null
+      }
+    },
+    {
+      "id": "q29",
+      "type": "reasoning",
+      "answerable": true,
+      "question": "What happens if an investor submits multiple purchase applications exceeding Rs. 10 crores in SBI Credit Risk Fund?",
+      "retrieval": {
+        "hit_rate": 1.0,
+        "recall": 1.0,
+        "precision": 0.2,
+        "mrr": 0.3333333333333333,
+        "ndcg": 0.5
+      },
+      "generation": {
+        "answer": "The AMC reserves the right to reject / compulsorily redeem units without any notice to the investor at applicable NAV, in case of multiple applications / transactions submitted by Investors amounting to more than Rs. 10 crores.",
+        "predicted_answerable": true,
+        "citations": [
+          {
+            "fund": "",
+            "source_file": "sid---sbi-credit-risk-fund.pdf",
+            "doc_type": "SID",
+            "as_on_date": "2026-11-30",
+            "location": "page 53"
+          },
+          {
+            "fund": "",
+            "source_file": "sid---sbi-credit-risk-fund.pdf",
+            "doc_type": "SID",
+            "as_on_date": "2026-11-30",
+            "location": "page 5"
+          },
+          {
+            "fund": "",
+            "source_file": "sid---sbi-credit-risk-fund.pdf",
+            "doc_type": "SID",
+            "as_on_date": "2026-11-30",
+            "location": "page 6"
+          }
+        ],
+        "latency_ms": 41141.3,
+        "prompt_tokens": 1607,
+        "completion_tokens": 224,
+        "refusal_match": 1.0,
+        "numeric_exact_match": null
+      }
+    },
+    {
+      "id": "q30",
+      "type": "reasoning",
+      "answerable": true,
+      "question": "In SBI Credit Risk Fund's SID, why does the AMC recommend investors consider unadjusted portfolio maturity in addition to duration?",
+      "retrieval": {
+        "hit_rate": 0.0,
+        "recall": 0.0,
+        "precision": 0.0,
+        "mrr": 0.0,
+        "ndcg": 0.0
+      },
+      "generation": {
+        "answer": "Not found in the provided documents.",
+        "predicted_answerable": false,
+        "citations": [],
+        "latency_ms": 7610.2,
+        "prompt_tokens": 1120,
+        "completion_tokens": 28,
+        "refusal_match": 0.0,
+        "numeric_exact_match": null
+      }
+    },
+    {
+      "id": "q31",
+      "type": "multi-hop",
+      "answerable": true,
+      "question": "Compare the Direct Plan Growth NAV change from September 30, 2026 to October 31, 2026 between SBI Large & Midcap Fund and SBI Credit Risk Fund using their monthly portfolios.",
+      "retrieval": {
+        "hit_rate": 0.0,
+        "recall": 0.0,
+        "precision": 0.0,
+        "mrr": 0.0,
+        "ndcg": 0.0
+      },
+      "generation": {
+        "answer": "Not found in the provided documents.",
+        "predicted_answerable": false,
+        "citations": [],
+        "latency_ms": 13791.4,
+        "prompt_tokens": 1952,
+        "completion_tokens": 28,
+        "refusal_match": 0.0,
+        "numeric_exact_match": null
+      }
+    },
+    {
+      "id": "q32",
+      "type": "multi-hop",
+      "answerable": true,
+      "question": "What is the combined total AUM (in Rs. Lakhs and Rs. Crores) of SBI Large & Midcap Fund and SBI Credit Risk Fund as of October 2026?",
+      "retrieval": {
+        "hit_rate": 0.0,
+        "recall": 0.0,
+        "precision": 0.0,
+        "mrr": 0.0,
+        "ndcg": 0.0
+      },
+      "generation": {
+        "answer": "Not found in the provided documents.",
+        "predicted_answerable": false,
+        "citations": [],
+        "latency_ms": 12927.3,
+        "prompt_tokens": 1334,
+        "completion_tokens": 28,
+        "refusal_match": 0.0,
+        "numeric_exact_match": null
+      }
+    },
+    {
+      "id": "q33",
+      "type": "multi-hop",
+      "answerable": true,
+      "question": "Which securities were deleted or reduced from SBI Large & Midcap Fund in October 2026 according to the factsheet, and what is the current % to AUM of Indus Towers Ltd. in the portfolio Excel?",
+      "retrieval": {
+        "hit_rate": 0.0,
+        "recall": 0.0,
+        "precision": 0.0,
+        "mrr": 0.0,
+        "ndcg": 0.0
+      },
+      "generation": {
+        "answer": "Not found in the provided documents.",
+        "predicted_answerable": false,
+        "citations": [],
+        "latency_ms": 15995.8,
+        "prompt_tokens": 2028,
+        "completion_tokens": 28,
+        "refusal_match": 0.0,
+        "numeric_exact_match": null
+      }
+    },
+    {
+      "id": "q34",
+      "type": "multi-hop",
+      "answerable": true,
+      "question": "How does SBI Credit Risk Fund's actual CDMDF investment percentage in the October 2026 portfolio compare to the 25 bps target mentioned in the SID?",
+      "retrieval": {
+        "hit_rate": 1.0,
+        "recall": 0.5,
+        "precision": 0.2,
+        "mrr": 0.2,
+        "ndcg": 0.23719771276929622
+      },
+      "generation": {
+        "answer": "Not found in the provided documents.",
+        "predicted_answerable": false,
+        "citations": [],
+        "latency_ms": 15062.3,
+        "prompt_tokens": 1757,
+        "completion_tokens": 28,
+        "refusal_match": 0.0,
+        "numeric_exact_match": null
+      }
+    },
+    {
+      "id": "q35",
+      "type": "multi-hop",
+      "answerable": true,
+      "question": "Compare the Regular Plan and Direct Plan TERs of SBI Large & Midcap Fund and SBI Credit Risk Fund in October 2026, and identify which scheme has a lower Direct Plan TER.",
+      "retrieval": {
+        "hit_rate": 1.0,
+        "recall": 1.0,
+        "precision": 0.2,
+        "mrr": 0.25,
+        "ndcg": 0.43067655807339306
+      },
+      "generation": {
+        "answer": "Not found in the provided documents.",
+        "predicted_answerable": false,
+        "citations": [],
+        "latency_ms": 15403.9,
+        "prompt_tokens": 2093,
+        "completion_tokens": 28,
+        "refusal_match": 0.0,
+        "numeric_exact_match": null
+      }
+    },
+    {
+      "id": "q36",
+      "type": "numeric",
+      "answerable": true,
+      "question": "What are the Standard Deviation, Beta, Sharpe Ratio, and Information Ratio of SBI Large & Midcap Fund as on October 30, 2026?",
+      "retrieval": {
+        "hit_rate": 0.0,
+        "recall": 0.0,
+        "precision": 0.0,
+        "mrr": 0.0,
+        "ndcg": 0.0
+      },
+      "generation": {
+        "answer": "Not found in the provided documents.",
+        "predicted_answerable": false,
+        "citations": [],
+        "latency_ms": 14149.3,
+        "prompt_tokens": 1239,
+        "completion_tokens": 28,
+        "refusal_match": 0.0,
+        "numeric_exact_match": 0.0
+      }
+    },
+    {
+      "id": "q37",
+      "type": "numeric",
+      "answerable": true,
+      "question": "What are the Modified Duration, Average Maturity, Macaulay Duration, and Yield to Maturity (YTM) of SBI Credit Risk Fund in the October 2026 factsheet?",
+      "retrieval": {
+        "hit_rate": 1.0,
+        "recall": 1.0,
+        "precision": 0.2,
+        "mrr": 0.2,
+        "ndcg": 0.38685280723454163
+      },
+      "generation": {
+        "answer": "2.06 years, 2.80 years, 2.20 years, 9.38%",
+        "predicted_answerable": true,
+        "citations": [
+          {
+            "fund": "",
+            "source_file": "SBI-Credit-Risk-Fund-Factsheet-October-2026.pdf",
+            "doc_type": "factsheet",
+            "as_on_date": "2026-10-30",
+            "location": "page 1"
+          }
+        ],
+        "latency_ms": 24849.5,
+        "prompt_tokens": 1604,
+        "completion_tokens": 105,
+        "refusal_match": 1.0,
+        "numeric_exact_match": 1.0
+      }
+    },
+    {
+      "id": "q38",
+      "type": "numeric",
+      "answerable": true,
+      "question": "What is the quantity, market value (Rs. in Lakhs), and % to AUM of HDFC Bank Ltd. in SBI Large & Midcap Fund as on October 31, 2026?",
+      "retrieval": {
+        "hit_rate": 0.0,
+        "recall": 0.0,
+        "precision": 0.0,
+        "mrr": 0.0,
+        "ndcg": 0.0
+      },
+      "generation": {
+        "answer": "Not found in the provided documents.",
+        "predicted_answerable": false,
+        "citations": [],
+        "latency_ms": 8492.2,
+        "prompt_tokens": 1274,
+        "completion_tokens": 28,
+        "refusal_match": 0.0,
+        "numeric_exact_match": 0.0
+      }
+    },
+    {
+      "id": "q39",
+      "type": "numeric",
+      "answerable": true,
+      "question": "What is the value and percentage to AUM of TREPS in SBI Large & Midcap Fund's October 2026 portfolio?",
+      "retrieval": {
+        "hit_rate": 0.0,
+        "recall": 0.0,
+        "precision": 0.0,
+        "mrr": 0.0,
+        "ndcg": 0.0
+      },
+      "generation": {
+        "answer": "Not found in the provided documents.",
+        "predicted_answerable": false,
+        "citations": [],
+        "latency_ms": 9814.1,
+        "prompt_tokens": 1948,
+        "completion_tokens": 28,
+        "refusal_match": 0.0,
+        "numeric_exact_match": 0.0
+      }
+    },
+    {
+      "id": "q40",
+      "type": "numeric",
+      "answerable": true,
+      "question": "What was the market value on October 30, 2026 and annualised return for a Rs. 10,000 monthly SIP over 10 years (total invested Rs. 12,00,000) in SBI Large & Midcap Fund?",
+      "retrieval": {
+        "hit_rate": 0.0,
+        "recall": 0.0,
+        "precision": 0.0,
+        "mrr": 0.0,
+        "ndcg": 0.0
+      },
+      "generation": {
+        "answer": "Not found in the provided documents.",
+        "predicted_answerable": false,
+        "citations": [],
+        "latency_ms": 15151.1,
+        "prompt_tokens": 1978,
+        "completion_tokens": 28,
+        "refusal_match": 0.0,
+        "numeric_exact_match": 0.0
+      }
+    },
+    {
+      "id": "q41",
+      "type": "numeric",
+      "answerable": true,
+      "question": "What was the market value on October 30, 2026 and annualised return for a Rs. 10,000 monthly SIP over 10 years (total invested Rs. 12,00,000) in SBI Credit Risk Fund?",
+      "retrieval": {
+        "hit_rate": 0.0,
+        "recall": 0.0,
+        "precision": 0.0,
+        "mrr": 0.0,
+        "ndcg": 0.0
+      },
+      "generation": {
+        "answer": "Not found in the provided documents.",
+        "predicted_answerable": false,
+        "citations": [],
+        "latency_ms": 15574.5,
+        "prompt_tokens": 2019,
+        "completion_tokens": 28,
+        "refusal_match": 0.0,
+        "numeric_exact_match": 0.0
+      }
+    },
+    {
+      "id": "q42",
+      "type": "numeric",
+      "answerable": true,
+      "question": "What are the 1-year compounded annualised returns for Regular Plan, Direct Plan, and Benchmark in SBI Credit Risk Fund as on October 30, 2026?",
+      "retrieval": {
+        "hit_rate": 0.0,
+        "recall": 0.0,
+        "precision": 0.0,
+        "mrr": 0.0,
+        "ndcg": 0.0
+      },
+      "generation": {
+        "answer": "Not found in the provided documents.",
+        "predicted_answerable": false,
+        "citations": [],
+        "latency_ms": 15167.0,
+        "prompt_tokens": 1955,
+        "completion_tokens": 28,
+        "refusal_match": 0.0,
+        "numeric_exact_match": 0.0
+      }
+    },
+    {
+      "id": "q43",
+      "type": "numeric",
+      "answerable": true,
+      "question": "What is the portfolio turnover ratio reported in SBI Large & Midcap Fund's October 2026 monthly portfolio statement?",
+      "retrieval": {
+        "hit_rate": 0.0,
+        "recall": 0.0,
+        "precision": 0.0,
+        "mrr": 0.0,
+        "ndcg": 0.0
+      },
+      "generation": {
+        "answer": "Lower of purchases or sales of securities during the twelve months ended October 31, 2026 / Average Net Assets during the twelve months ended October 31, 2026.",
+        "predicted_answerable": true,
+        "citations": [
+          {
+            "fund": "SBI Large & Midcap Fund",
+            "source_file": "SBI-LARGE-MIDCAP-FUND-MONTHLY-PORTFOLIO---OCTOBER-2026.xlsx",
+            "doc_type": "portfolio",
+            "as_on_date": "2026-10-31",
+            "location": "sheet SLMF row 260"
+          }
+        ],
+        "latency_ms": 38426.9,
+        "prompt_tokens": 1701,
+        "completion_tokens": 145,
+        "refusal_match": 1.0,
+        "numeric_exact_match": 0.0
+      }
+    },
+    {
+      "id": "q44",
+      "type": "numeric",
+      "answerable": true,
+      "question": "What are the market values and % to AUM of the two Treasury Bills held by SBI Large & Midcap Fund on October 31, 2026?",
+      "retrieval": {
+        "hit_rate": 0.0,
+        "recall": 0.0,
+        "precision": 0.0,
+        "mrr": 0.0,
+        "ndcg": 0.0
+      },
+      "generation": {
+        "answer": "Not found in the provided documents.",
+        "predicted_answerable": false,
+        "citations": [],
+        "latency_ms": 8866.8,
+        "prompt_tokens": 1603,
+        "completion_tokens": 28,
+        "refusal_match": 0.0,
+        "numeric_exact_match": 0.0
+      }
+    },
+    {
+      "id": "q45",
+      "type": "numeric",
+      "answerable": true,
+      "question": "What is the credit rating allocation percentage for AA, Below AA, Sovereign, and AAA and Equivalent in SBI Credit Risk Fund's October 2026 factsheet?",
+      "retrieval": {
+        "hit_rate": 1.0,
+        "recall": 1.0,
+        "precision": 0.2,
+        "mrr": 1.0,
+        "ndcg": 1.0
+      },
+      "generation": {
+        "answer": "5.69% AA, 39.09% Below AA, 11.30% Sovereign, Not found in the provided documents.",
+        "predicted_answerable": true,
+        "citations": [
+          {
+            "fund": "SBI Credit Risk Fund",
+            "source_file": "SBI-Credit-Risk-Fund-Factsheet-October-2026.pdf",
+            "doc_type": "factsheet",
+            "as_on_date": "2026-10-30",
+            "location": "page 1"
+          }
+        ],
+        "latency_ms": 39347.3,
+        "prompt_tokens": 1925,
+        "completion_tokens": 123,
+        "refusal_match": 1.0,
+        "numeric_exact_match": 0.5
+      }
+    },
+    {
+      "id": "q46",
+      "type": "hallucination",
+      "answerable": false,
+      "question": "What was the NAV of SBI Small Cap Fund Direct Plan Growth on October 31, 2026?",
+      "retrieval": null,
+      "generation": {
+        "answer": "Not found in the provided documents.",
+        "predicted_answerable": false,
+        "citations": [],
+        "latency_ms": 9890.1,
+        "prompt_tokens": 1823,
+        "completion_tokens": 28,
+        "refusal_match": 1.0,
+        "numeric_exact_match": null
+      }
+    },
+    {
+      "id": "q47",
+      "type": "hallucination",
+      "answerable": false,
+      "question": "What dividend per unit was declared by SBI Credit Risk Fund in November 2026?",
+      "retrieval": null,
+      "generation": {
+        "answer": "Not found in the provided documents.",
+        "predicted_answerable": false,
+        "citations": [],
+        "latency_ms": 8433.8,
+        "prompt_tokens": 1343,
+        "completion_tokens": 28,
+        "refusal_match": 1.0,
+        "numeric_exact_match": null
+      }
+    },
+    {
+      "id": "q48",
+      "type": "hallucination",
+      "answerable": false,
+      "question": "How many shares of Reliance Industries Ltd. did SBI Large & Midcap Fund hold as on October 31, 2026?",
+      "retrieval": null,
+      "generation": {
+        "answer": "Not found in the provided documents.",
+        "predicted_answerable": false,
+        "citations": [],
+        "latency_ms": 10057.3,
+        "prompt_tokens": 2017,
+        "completion_tokens": 28,
+        "refusal_match": 1.0,
+        "numeric_exact_match": null
+      }
+    },
+    {
+      "id": "q49",
+      "type": "hallucination",
+      "answerable": false,
+      "question": "What is the expected 2027 target return percentage announced by SBI Mutual Fund for SBI Large & Midcap Fund?",
+      "retrieval": null,
+      "generation": {
+        "answer": "Not found in the provided documents.",
+        "predicted_answerable": false,
+        "citations": [],
+        "latency_ms": 14021.6,
+        "prompt_tokens": 1724,
+        "completion_tokens": 28,
+        "refusal_match": 1.0,
+        "numeric_exact_match": null
+      }
+    },
+    {
+      "id": "q50",
+      "type": "hallucination",
+      "answerable": false,
+      "question": "What is the CEO salary of SBI Funds Management Limited for FY 2026-27?",
+      "retrieval": null,
+      "generation": {
+        "answer": "Not found in the provided documents.",
+        "predicted_answerable": false,
+        "citations": [],
+        "latency_ms": 11943.8,
+        "prompt_tokens": 1126,
+        "completion_tokens": 28,
+        "refusal_match": 1.0,
+        "numeric_exact_match": null
+      }
+    }
+  ]
+}

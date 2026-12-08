@@ -10,7 +10,13 @@ if str(ROOT) not in sys.path:
 import httpx  # noqa: E402
 import streamlit as st  # noqa: E402
 
-from src.common.config import HYBRID_PREFETCH_LIMIT, HYBRID_TOP_K, LLM_MODEL, load_env  # noqa: E402
+from src.common.config import (  # noqa: E402
+    HYBRID_PREFETCH_LIMIT,
+    LLM_MODEL,
+    RERANK_CANDIDATES,
+    RERANK_TOP_N,
+    load_env,
+)
 
 load_env()
 API_URL = os.getenv("API_BASE_URL", "http://127.0.0.1:8000").rstrip("/")
@@ -80,8 +86,9 @@ def main() -> None:
 
     payload = {
         "question": prompt,
-        "mode": "hybrid",
-        "top_k": HYBRID_TOP_K,
+        "mode": "hybrid_rerank",
+        "top_k": RERANK_TOP_N,
+        "candidate_k": RERANK_CANDIDATES,
         "prefetch_limit": HYBRID_PREFETCH_LIMIT,
         "model": LLM_MODEL,
     }

@@ -15,11 +15,14 @@ LLM_MODEL = "llama3.1:8b"
 GROQ_JUDGE_MODEL = "openai/gpt-oss-120b"
 EMBED_MODEL = "BAAI/bge-small-en-v1.5"
 SPARSE_MODEL = "Qdrant/bm25"
+RERANK_MODEL = "BAAI/bge-reranker-v2-m3"
 
 DENSE_VECTOR_NAME = "dense"
 SPARSE_VECTOR_NAME = "bm25"
-HYBRID_PREFETCH_LIMIT = 20
+HYBRID_PREFETCH_LIMIT = 50
 HYBRID_TOP_K = 10
+RERANK_CANDIDATES = 50
+RERANK_TOP_N = 10
 
 
 def load_env(env_path: Path = ROOT / ".env") -> None:

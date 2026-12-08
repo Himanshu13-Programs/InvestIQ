@@ -18,11 +18,14 @@ from src.common.config import (  # noqa: E402
     HYBRID_PREFETCH_LIMIT,
     HYBRID_TOP_K,
     LLM_MODEL,
+    RERANK_CANDIDATES,
+    RERANK_MODEL,
+    RERANK_TOP_N,
     ROOT,
     SPARSE_MODEL,
 )
 from src.generate.generator import answer_question  # noqa: E402
-from src.retrieve.retriever import retrieve, retrieve_hybrid  # noqa: E402
+from src.retrieve.retriever import retrieve, retrieve_and_rerank, retrieve_hybrid  # noqa: E402
 from eval.generation_metrics import evaluate_with_ragas, score_deterministic_generation  # noqa: E402
 from eval.retrieval_metrics import aggregate_retrieval_metrics, score_retrieval_item  # noqa: E402
 
@@ -50,7 +53,16 @@ def format_markdown_section(summary: dict, run_label: str = "Baseline (Dense BGE
         "### Configuration",
         f"- **Mode:** `{summary.get('mode', 'dense')}` | **Collection:** `{summary['collection']}`",
         f"- **Embeddings:** `{EMBED_MODEL}`"
-        + (f" + `{SPARSE_MODEL}` (RRF prefetch={summary.get('prefetch_limit')})" if summary.get("mode") == "hybrid" else ""),
+        + (
+            f" + `{SPARSE_MODEL}` (RRF prefetch={summary.get('prefetch_limit')})"
+            if summary.get("mode") in ("hybrid", "hybrid_rerank")
+            else ""
+        ),
+        *(
+            [f"- **Reranker:** `{summary.get('rerank_model')}` (candidate_k={summary.get('candidate_k')} -> top_k={summary['top_k']})"]
+            if summary.get("mode") == "hybrid_rerank"
+            else []
+        ),
         f"- **Generator LLM:** `{summary.get('generator_model', LLM_MODEL)}`",
         f"- **Chunking:** `CHUNK_SIZE={CHUNK_SIZE}` tokens, `CHUNK_OVERLAP={CHUNK_OVERLAP}` tokens",
         f"- **Top-K:** `{summary['top_k']}` | **Golden Questions:** `{summary['total_questions']}`",
@@ -105,6 +117,8 @@ def run_evaluation(
     top_k: int = 5,
     mode: str = "dense",
     prefetch_limit: int = HYBRID_PREFETCH_LIMIT,
+    candidate_k: int = RERANK_CANDIDATES,
+    rerank_model: str = RERANK_MODEL,
     collection_name: str | None = None,
     retrieval_only: bool = False,
     use_ragas: bool = False,
@@ -116,7 +130,9 @@ def run_evaluation(
     if not rows:
         raise ValueError(f"Golden dataset is empty: {golden_path}")
 
-    target_collection = collection_name or (HYBRID_COLLECTION if mode == "hybrid" else COLLECTION)
+    target_collection = collection_name or (
+        HYBRID_COLLECTION if mode in ("hybrid", "hybrid_rerank") else COLLECTION
+    )
     retrieval_scores: list[dict[str, float]] = []
     by_type_retrieval: dict[str, list[dict[str, float]]] = defaultdict(list)
     gen_records: list[dict] = []
@@ -128,7 +144,16 @@ def run_evaluation(
         answerable = bool(row.get("answerable", True))
 
         if retrieval_only:
-            if mode == "hybrid":
+            if mode == "hybrid_rerank":
+                hits = retrieve_and_rerank(
+                    query=q,
+                    top_k=top_k,
+                    candidate_k=candidate_k,
+                    prefetch_limit=prefetch_limit,
+                    collection_name=target_collection,
+                    rerank_model=rerank_model,
+                )
+            elif mode == "hybrid":
                 hits = retrieve_hybrid(
                     query=q,
                     top_k=top_k,
@@ -146,6 +171,8 @@ def run_evaluation(
                 model=model,
                 mode=mode,
                 prefetch_limit=prefetch_limit,
+                candidate_k=candidate_k,
+                rerank_model=rerank_model,
             )
             hits = rag.retrieved
             det = score_deterministic_generation(rag.answer, rag.answerable, row)
@@ -189,7 +216,9 @@ def run_evaluation(
     summary: dict = {
         "mode": mode,
         "collection": target_collection,
-        "prefetch_limit": prefetch_limit if mode == "hybrid" else None,
+        "prefetch_limit": prefetch_limit if mode in ("hybrid", "hybrid_rerank") else None,
+        "candidate_k": candidate_k if mode == "hybrid_rerank" else None,
+        "rerank_model": rerank_model if mode == "hybrid_rerank" else None,
         "generator_model": model,
         "top_k": top_k,
         "total_questions": len(rows),
@@ -238,9 +267,11 @@ def main() -> None:
     parser.add_argument("--golden", type=Path, default=DEFAULT_GOLDEN)
     parser.add_argument("--out", type=Path, default=DEFAULT_OUT)
     parser.add_argument("--md", type=Path, default=DEFAULT_MD)
-    parser.add_argument("--mode", choices=("dense", "hybrid"), default="dense")
+    parser.add_argument("--mode", choices=("dense", "hybrid", "hybrid_rerank"), default="dense")
     parser.add_argument("-k", "--top-k", type=int, default=None)
+    parser.add_argument("--candidate-k", type=int, default=RERANK_CANDIDATES)
     parser.add_argument("--prefetch-limit", type=int, default=HYBRID_PREFETCH_LIMIT)
+    parser.add_argument("--rerank-model", default=RERANK_MODEL)
     parser.add_argument("--retrieval-only", action="store_true")
     parser.add_argument("--ragas", action="store_true")
     parser.add_argument("--model", default=LLM_MODEL)
@@ -248,12 +279,26 @@ def main() -> None:
     parser.add_argument("--label", default=None)
     args = parser.parse_args()
 
-    top_k = args.top_k if args.top_k is not None else (HYBRID_TOP_K if args.mode == "hybrid" else 5)
-    label = args.label or (
-        f"Hybrid RRF (Dense + BM25, prefetch={args.prefetch_limit}, top_k={top_k})"
-        if args.mode == "hybrid"
-        else f"Baseline (Dense BGE-small, top_k={top_k})"
-    )
+    if args.top_k is not None:
+        top_k = args.top_k
+    elif args.mode == "hybrid_rerank":
+        top_k = RERANK_TOP_N
+    elif args.mode == "hybrid":
+        top_k = HYBRID_TOP_K
+    else:
+        top_k = 5
+
+    if args.label:
+        label = args.label
+    elif args.mode == "hybrid_rerank":
+        label = (
+            f"Hybrid RRF + Cross-Encoder ({args.rerank_model}, "
+            f"prefetch={args.prefetch_limit}, cand={args.candidate_k} -> top_k={top_k})"
+        )
+    elif args.mode == "hybrid":
+        label = f"Hybrid RRF (Dense + BM25, prefetch={args.prefetch_limit}, top_k={top_k})"
+    else:
+        label = f"Baseline (Dense BGE-small, top_k={top_k})"
 
     report = run_evaluation(
         golden_path=args.golden,
@@ -262,6 +307,8 @@ def main() -> None:
         top_k=top_k,
         mode=args.mode,
         prefetch_limit=args.prefetch_limit,
+        candidate_k=args.candidate_k,
+        rerank_model=args.rerank_model,
         retrieval_only=args.retrieval_only,
         use_ragas=args.ragas,
         model=args.model,

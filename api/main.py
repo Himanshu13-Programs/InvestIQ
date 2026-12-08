@@ -18,15 +18,18 @@ from src.common.config import (  # noqa: E402
     EMBED_MODEL,
     HYBRID_COLLECTION,
     HYBRID_PREFETCH_LIMIT,
-    HYBRID_TOP_K,
     LLM_MODEL,
     MANIFEST,
+    RERANK_CANDIDATES,
+    RERANK_MODEL,
+    RERANK_TOP_N,
     SPARSE_MODEL,
 )
 from src.generate.generator import answer_question, stream_answer  # noqa: E402
 from src.generate.schemas import RAGResponse  # noqa: E402
 from src.index.embedder import get_embedder, get_sparse_embedder  # noqa: E402
-from src.retrieve.retriever import retrieve, retrieve_hybrid  # noqa: E402
+from src.retrieve.reranker import get_reranker  # noqa: E402
+from src.retrieve.retriever import retrieve, retrieve_and_rerank, retrieve_hybrid  # noqa: E402
 
 FUNDS = sorted({meta["fund"] for meta in MANIFEST.values()})
 
@@ -35,28 +38,42 @@ FUNDS = sorted({meta["fund"] for meta in MANIFEST.values()})
 async def lifespan(_app: FastAPI):
     get_embedder()
     get_sparse_embedder()
+    get_reranker()
     yield
 
 
 app = FastAPI(
     title="InvestIQ API",
-    description="Mutual Fund RAG backend over Qdrant (Dense + BM25 Hybrid RRF) + Ollama",
-    version="0.2.0",
+    description="Mutual Fund RAG backend over Qdrant (Hybrid RRF + Cross-Encoder Reranker) + Ollama",
+    version="0.3.0",
     lifespan=lifespan,
 )
 
 
 class QueryRequest(BaseModel):
     question: str = Field(..., min_length=1)
-    mode: Literal["dense", "hybrid"] = "hybrid"
-    top_k: int = Field(default=HYBRID_TOP_K, ge=1, le=20)
-    prefetch_limit: int = Field(default=HYBRID_PREFETCH_LIMIT, ge=1, le=50)
+    mode: Literal["dense", "hybrid", "hybrid_rerank"] = "hybrid_rerank"
+    top_k: int = Field(default=RERANK_TOP_N, ge=1, le=20)
+    candidate_k: int = Field(default=RERANK_CANDIDATES, ge=1, le=100)
+    prefetch_limit: int = Field(default=HYBRID_PREFETCH_LIMIT, ge=1, le=100)
+    rerank_model: str = RERANK_MODEL
     fund: str | None = None
     doc_type: str | None = None
     model: str = LLM_MODEL
 
 
 def _run_retrieve(req: QueryRequest) -> list[dict]:
+    if req.mode == "hybrid_rerank":
+        return retrieve_and_rerank(
+            query=req.question,
+            top_k=req.top_k,
+            candidate_k=req.candidate_k,
+            prefetch_limit=req.prefetch_limit,
+            collection_name=HYBRID_COLLECTION,
+            rerank_model=req.rerank_model,
+            fund=req.fund,
+            doc_type=req.doc_type,
+        )
     if req.mode == "hybrid":
         return retrieve_hybrid(
             query=req.question,
@@ -92,6 +109,7 @@ def health() -> dict:
         "collections": {"dense": COLLECTION, "hybrid": HYBRID_COLLECTION},
         "embed_model": EMBED_MODEL,
         "sparse_model": SPARSE_MODEL,
+        "rerank_model": RERANK_MODEL,
         "llm_model": LLM_MODEL,
         "funds": FUNDS,
     }
@@ -114,6 +132,8 @@ def chat_endpoint(req: QueryRequest) -> RAGResponse:
         top_k=req.top_k,
         mode=req.mode,
         prefetch_limit=req.prefetch_limit,
+        candidate_k=req.candidate_k,
+        rerank_model=req.rerank_model,
         fund=req.fund,
         doc_type=req.doc_type,
         model=req.model,

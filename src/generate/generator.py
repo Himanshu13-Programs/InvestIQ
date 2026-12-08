@@ -9,10 +9,12 @@ from src.common.config import (
     HYBRID_COLLECTION,
     HYBRID_PREFETCH_LIMIT,
     LLM_MODEL,
+    RERANK_CANDIDATES,
+    RERANK_MODEL,
     get_ollama_url,
 )
 from src.generate.schemas import GeneratedAnswer, RAGResponse
-from src.retrieve.retriever import retrieve, retrieve_hybrid
+from src.retrieve.retriever import retrieve, retrieve_and_rerank, retrieve_hybrid
 
 SYSTEM_PROMPT = """You are InvestIQ, a factual Mutual Fund Q&A assistant.
 Answer the user's question ONLY using the numbered context chunks provided below.
@@ -60,7 +62,7 @@ def generate_answer(
     question: str,
     chunks: list[dict],
     model: str = LLM_MODEL,
-    timeout: float = 120.0,
+    timeout: float = 200.0,
 ) -> tuple[GeneratedAnswer, dict]:
     """Call Ollama /api/chat with JSON schema structured output."""
     if not chunks:
@@ -102,7 +104,7 @@ def stream_answer(
     question: str,
     chunks: list[dict],
     model: str = LLM_MODEL,
-    timeout: float = 120.0,
+    timeout: float = 200.0,
 ) -> Iterator[dict]:
     """Stream response tokens from Ollama /api/chat, yielding token and done events."""
     if not chunks:
@@ -161,10 +163,24 @@ def _fetch_chunks(
     collection_name: str | None,
     mode: str,
     prefetch_limit: int,
+    candidate_k: int,
+    rerank_model: str,
     fund: str | None,
     doc_type: str | None,
     source_file: str | None,
 ) -> list[dict]:
+    if mode == "hybrid_rerank":
+        return retrieve_and_rerank(
+            query=question,
+            top_k=top_k,
+            candidate_k=candidate_k,
+            prefetch_limit=prefetch_limit,
+            collection_name=collection_name or HYBRID_COLLECTION,
+            rerank_model=rerank_model,
+            fund=fund,
+            doc_type=doc_type,
+            source_file=source_file,
+        )
     if mode == "hybrid":
         return retrieve_hybrid(
             query=question,
@@ -195,8 +211,10 @@ def answer_question(
     model: str = LLM_MODEL,
     mode: str = "dense",
     prefetch_limit: int = HYBRID_PREFETCH_LIMIT,
+    candidate_k: int = RERANK_CANDIDATES,
+    rerank_model: str = RERANK_MODEL,
 ) -> RAGResponse:
-    """Run dense or hybrid retrieval followed by grounded structured generation."""
+    """Run dense, hybrid, or hybrid+rerank retrieval followed by grounded generation."""
     t0 = time.perf_counter()
     chunks = _fetch_chunks(
         question=question,
@@ -204,6 +222,8 @@ def answer_question(
         collection_name=collection_name,
         mode=mode,
         prefetch_limit=prefetch_limit,
+        candidate_k=candidate_k,
+        rerank_model=rerank_model,
         fund=fund,
         doc_type=doc_type,
         source_file=source_file,
@@ -234,6 +254,8 @@ def stream_answer_question(
     model: str = LLM_MODEL,
     mode: str = "dense",
     prefetch_limit: int = HYBRID_PREFETCH_LIMIT,
+    candidate_k: int = RERANK_CANDIDATES,
+    rerank_model: str = RERANK_MODEL,
 ) -> tuple[list[dict], Iterator[dict]]:
     """Retrieve chunks and return them alongside a token stream from Ollama."""
     chunks = _fetch_chunks(
@@ -242,6 +264,8 @@ def stream_answer_question(
         collection_name=collection_name,
         mode=mode,
         prefetch_limit=prefetch_limit,
+        candidate_k=candidate_k,
+        rerank_model=rerank_model,
         fund=fund,
         doc_type=doc_type,
         source_file=source_file,
